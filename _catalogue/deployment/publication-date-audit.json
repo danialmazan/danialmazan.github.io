@@ -256,6 +256,35 @@
       "date_basis": "successful Pages deployment of the latest changed published files"
     },
     {
+      "id": "madrid-urna-a-urna",
+      "repository": "danialmazan/danialmazan.github.io",
+      "path": "madrid-urna-a-urna",
+      "branch": "master",
+      "commit": "8a456e37b0645145f4f6d24e3649d9145529518b",
+      "commit_url": "https://github.com/danialmazan/danialmazan.github.io/commit/8a456e37b0645145f4f6d24e3649d9145529518b",
+      "committed_at": "2026-11-30T19:44:55+01:00",
+      "message": "Publish Madrid, de urna a urna",
+      "published_files_changed": [
+        "madrid-urna-a-urna/assets/madrid-election-change/daniel-mark.svg",
+        "madrid-urna-a-urna/assets/madrid-election-change/madrid-29n.geojson",
+        "madrid-urna-a-urna/assets/madrid-election-change/sections.json",
+        "madrid-urna-a-urna/assets/madrid-election-change/story.css",
+        "madrid-urna-a-urna/assets/madrid-election-change/story.js",
+        "madrid-urna-a-urna/assets/madrid-election-change/summary.json",
+        "madrid-urna-a-urna/assets/madrid-election-change/urnas.png",
+        "madrid-urna-a-urna/assets/madrid-elections-2023/article.css",
+        "madrid-urna-a-urna/assets/madrid-elections-2023/maplibre-gl.css",
+        "madrid-urna-a-urna/assets/madrid-elections-2023/maplibre-gl.js",
+        "madrid-urna-a-urna/en/index.html",
+        "madrid-urna-a-urna/index.html",
+        "madrid-urna-a-urna/social-en-a7d5652a43.png",
+        "madrid-urna-a-urna/social-es-3dd8fb7cc9.png"
+      ],
+      "published_at": "2026-11-30T18:46:35Z",
+      "deployment_url": "https://github.com/danialmazan/danialmazan.github.io/actions/runs/46487719999/job/142092234070",
+      "date_basis": "successful Pages deployment of the latest changed published files"
+    },
+    {
       "id": "madrid-elections-2023",
       "repository": "danialmazan/elections",
       "path": "madrid_elections_2023.html",

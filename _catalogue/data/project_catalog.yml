@@ -277,6 +277,20 @@ sections:
           en: "Explore polls and model votes, seats, joint lists and withdrawals for Spain’s Congress. In Spanish."
           es: "Explora las encuestas, ajusta el voto y simula escaños, listas conjuntas y retiradas para el Congreso."
         url: "https://danielalmazan.com/debisacarmasvotos/"
+      - id: madrid-urna-a-urna
+        topics: [elections, places]
+        format: {en: "Election maps", es: "Mapas electorales"}
+        summary:
+          en: "Explore how Madrid voted in the 2023 and 2026 general elections."
+          es: "Explora cómo votó Madrid en las generales de 2023 y 2026."
+        last_published: "2026-11-30"
+        title: {en: "Madrid, ballot to ballot", es: "Madrid, de urna a urna"}
+        description:
+          en: "Interactive maps of turnout and voting shifts in Madrid between the 2023 and 2026 general elections, census section by census section."
+          es: "Mapas del cambio de participación y voto en Madrid entre las generales de 2023 y 2026, sección censal a sección censal."
+        url: "https://danielalmazan.com/madrid-urna-a-urna/"
+        url_en: "https://danielalmazan.com/madrid-urna-a-urna/en/"
+        url_es: "https://danielalmazan.com/madrid-urna-a-urna/"
       - id: madrid-elections-2023
         topics: ["elections", "places"]
         format: {en: "Election maps", es: "Mapas electorales"}
