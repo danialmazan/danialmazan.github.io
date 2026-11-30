@@ -322,7 +322,7 @@ sections:
         topics: ["games"]
         format: {en: "Geography game", es: "Juego de geografía"}
         summary: {en: "Recognise the silhouette, then place it on the map.", es: "Reconoce la silueta y sitúala en el mapa."}
-        last_published: "2026-11-24"
+        last_published: "2026-11-28"
         title: {en: "The Mapfather", es: "The Mapfather"}
         description:
           en: "Guess the country from its silhouette, then place it on a map. A new challenge every day."
@@ -343,7 +343,7 @@ sections:
         topics: ["games"]
         format: {en: "Flag puzzles", es: "Juegos de banderas"}
         summary: {en: "Four ways to test how well you know your flags.", es: "Pon a prueba cuánto sabes de banderas con cuatro juegos."}
-        last_published: "2026-11-24"
+        last_published: "2026-11-28"
         title: {en: "Flag Bag", es: "Flag Bag"}
         description:
           en: "Four flag guessing games. Identify flags, compare colours, zoom in or pick the right flag. Daily challenges and 10-round games."
@@ -358,6 +358,18 @@ sections:
       en: "Other projects and practical interactive tools"
       es: "Otros proyectos y herramientas interactivas prácticas"
     projects:
+      - id: a-todo-gasto
+        topics: ["people"]
+        format: {en: "Data explorer", es: "Explorador de datos"}
+        summary: {en: "What Spain’s public administrations spend, on what, compared with Europe.", es: "Cuánto gastan las Administraciones Públicas en España, en qué y cómo se compara con Europa."}
+        last_published: "2026-11-30"
+        title: {en: "A todo gasto", es: "A todo gasto"}
+        description:
+          en: "Spain’s general government spending by function (COFOG) since 1995: where each euro goes, how it has changed in real terms and as a share of GDP, and how it compares with the rest of Europe. Data from IGAE and Eurostat."
+          es: "El gasto de las Administraciones Públicas en España por funciones (COFOG) desde 1995: a qué se dedica cada euro, cómo ha cambiado en términos reales y en % del PIB y cómo se compara con el resto de Europa. Datos de IGAE y Eurostat."
+        url: "https://danielalmazan.com/a-todo-gasto/"
+        url_en: "https://danielalmazan.com/a-todo-gasto/en/"
+        url_es: "https://danielalmazan.com/a-todo-gasto/"
       - id: chip-happens
         topics: ["technology"]
         format: {en: "Interactive documentary", es: "Documental interactivo"}
@@ -405,7 +417,7 @@ sections:
         url: "https://danielalmazan.com/salary-calculator-2026/"
 
 homepage:
-  featured: ["por-decreto", "chip-happens", "di-mi-nombre"]
+  featured: ["a-todo-gasto", "por-decreto", "chip-happens"]
 topics:
   all: {en: "All", es: "Todo"}
   places: {en: "Places", es: "Lugares"}

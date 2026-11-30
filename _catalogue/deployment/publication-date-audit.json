@@ -168,17 +168,16 @@
       "repository": "danialmazan/metromadrid",
       "path": "",
       "branch": "main",
-      "commit": "bc2711fa3d2f2c774c6fa9bd027ddc3f22f40e1d",
-      "commit_url": "https://github.com/danialmazan/metromadrid/commit/bc2711fa3d2f2c774c6fa9bd027ddc3f22f40e1d",
-      "committed_at": "2026-11-27T11:24:09Z",
-      "message": "Publish bilingual Metro Pulse with October 2026 demand",
+      "commit": "1fc5de2230543bccda5a70eb85fd793bb42d7d77",
+      "commit_url": "https://github.com/danialmazan/metromadrid/commit/1fc5de2230543bccda5a70eb85fd793bb42d7d77",
+      "committed_at": "2026-11-27T13:00:36Z",
+      "message": "Show selectable station search results in both explorers",
       "published_files_changed": [
-        "dashboard.html",
         "en/index.html",
         "index.html"
       ],
-      "published_at": "2026-11-27T11:25:11Z",
-      "deployment_url": "https://github.com/danialmazan/metromadrid/actions/runs/45990209559/job/140476021222",
+      "published_at": "2026-11-27T13:01:26Z",
+      "deployment_url": "https://github.com/danialmazan/metromadrid/actions/runs/46003417851/job/140520720160",
       "date_basis": "successful Pages deployment of the latest changed published files"
     },
     {
@@ -221,9 +220,9 @@
       "published_files_changed": [
         "madrid_public_transport.html"
       ],
-      "published_at": "2026-08-28T16:31:42Z",
-      "deployment_url": "https://github.com/danialmazan/transport/actions/runs/33190325184/job/98913994223",
-      "date_basis": "successful Pages deployment of the latest changed published files"
+      "published_at": "2026-08-28T16:31:28Z",
+      "deployment_url": "https://api.github.com/repos/danialmazan/transport/deployments/6144830854",
+      "date_basis": "superseded Pages deployment of the latest changed published files"
     },
     {
       "id": "airport-to-tower-distance-global-index",
@@ -268,9 +267,9 @@
       "published_files_changed": [
         "madrid_elections_2023.html"
       ],
-      "published_at": "2026-08-29T22:50:57Z",
-      "deployment_url": "https://github.com/danialmazan/elections/actions/runs/33279545831/job/99172296317",
-      "date_basis": "successful Pages deployment of the latest changed published files"
+      "published_at": "2026-08-29T22:50:44Z",
+      "deployment_url": "https://api.github.com/repos/danialmazan/elections/deployments/6160979563",
+      "date_basis": "superseded Pages deployment of the latest changed published files"
     },
     {
       "id": "spain-general-elections-hex",
@@ -326,18 +325,18 @@
       "repository": "danialmazan/danialmazan.github.io",
       "path": "mapfather",
       "branch": "master",
-      "commit": "e930f46c733bdbfeefb4ac35bc30efef3c26a973",
-      "commit_url": "https://github.com/danialmazan/danialmazan.github.io/commit/e930f46c733bdbfeefb4ac35bc30efef3c26a973",
-      "committed_at": "2026-11-24T20:08:59Z",
-      "message": "The Mapfather and Guessports: fit the phone header on narrow screens",
+      "commit": "28dedff18d4ae1e7112c350786839bb6af15af22",
+      "commit_url": "https://github.com/danialmazan/danialmazan.github.io/commit/28dedff18d4ae1e7112c350786839bb6af15af22",
+      "committed_at": "2026-11-28T10:51:04Z",
+      "message": "The Mapfather: stop mis-taps near Guess from revealing the answer on phones (source 4bdc0af)",
       "published_files_changed": [
-        "mapfather/assets/index-B7Zkz6A1.js",
-        "mapfather/assets/index-CCTWwQVo.css",
+        "mapfather/assets/index-CHMmIStg.css",
+        "mapfather/assets/index-Dp3FpZvj.js",
         "mapfather/index.html",
         "mapfather/sw.js"
       ],
-      "published_at": "2026-11-24T20:10:59Z",
-      "deployment_url": "https://github.com/danialmazan/danialmazan.github.io/actions/runs/45477730514/job/138743012298",
+      "published_at": "2026-11-28T10:52:36Z",
+      "deployment_url": "https://github.com/danialmazan/danialmazan.github.io/actions/runs/46137109848/job/140954968865",
       "date_basis": "successful Pages deployment of the latest changed published files"
     },
     {
@@ -364,18 +363,18 @@
       "repository": "danialmazan/danialmazan.github.io",
       "path": "flagbag",
       "branch": "master",
-      "commit": "7cb89d44a7d1f59bb5d4805415f410cadea00ae6",
-      "commit_url": "https://github.com/danialmazan/danialmazan.github.io/commit/7cb89d44a7d1f59bb5d4805415f410cadea00ae6",
-      "committed_at": "2026-11-24T19:29:07Z",
-      "message": "Flag Bag: fit the phone header without overflowing",
+      "commit": "b91acba3cb59e3e85d8d486a0b11bcb4c92e8a89",
+      "commit_url": "https://github.com/danialmazan/danialmazan.github.io/commit/b91acba3cb59e3e85d8d486a0b11bcb4c92e8a89",
+      "committed_at": "2026-11-28T10:48:23Z",
+      "message": "Flag Bag: fit the desktop 10-round summary above the fold (source 18722d5)",
       "published_files_changed": [
-        "flagbag/assets/index-CVXbqXdb.css",
-        "flagbag/assets/index-CwqrE2eR.js",
+        "flagbag/assets/index-B9yGb051.js",
+        "flagbag/assets/index-Ds5XstuM.css",
         "flagbag/index.html",
         "flagbag/sw.js"
       ],
-      "published_at": "2026-11-24T19:30:52Z",
-      "deployment_url": "https://github.com/danialmazan/danialmazan.github.io/actions/runs/45470702029/job/138718210032",
+      "published_at": "2026-11-28T10:50:02Z",
+      "deployment_url": "https://github.com/danialmazan/danialmazan.github.io/actions/runs/46136898378/job/140954340244",
       "date_basis": "successful Pages deployment of the latest changed published files"
     },
     {
@@ -917,6 +916,19 @@
       "message": "package-lock: nombre por-decreto",
       "published_at": "2026-11-25T22:32:02Z",
       "deployment_url": "https://github.com/danialmazan/por-decreto/actions/runs/45713944292/job/139555250400",
+      "date_basis": "successful GitHub Pages artifact deployment"
+    },
+    {
+      "id": "a-todo-gasto",
+      "repository": "danialmazan/a-todo-gasto",
+      "path": "",
+      "branch": "main",
+      "commit": "13d4b383906538fd8dd4afdfd802c8e2e2d105b0",
+      "commit_url": "https://github.com/danialmazan/a-todo-gasto/commit/13d4b383906538fd8dd4afdfd802c8e2e2d105b0",
+      "committed_at": "2026-11-30T16:47:04Z",
+      "message": "Add GitHub Pages workflow (validate, build, deploy)",
+      "published_at": "2026-11-30T16:48:01Z",
+      "deployment_url": "https://github.com/danialmazan/a-todo-gasto/actions/runs/46465923110/job/142014632897",
       "date_basis": "successful GitHub Pages artifact deployment"
     }
   ]
