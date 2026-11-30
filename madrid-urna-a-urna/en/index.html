@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madrid, ballot to ballot · Daniel Almazán</title>
+<meta name="description" content="How Madrid’s voting and turnout changed between the 2023 and 2026 general elections, census section by census section.">
+
+<link rel="canonical" href="https://danielalmazan.com/madrid-urna-a-urna/en/">
+<link rel="alternate" hreflang="es" href="https://danielalmazan.com/madrid-urna-a-urna/">
+<link rel="alternate" hreflang="en" href="https://danielalmazan.com/madrid-urna-a-urna/en/">
+<link rel="alternate" hreflang="x-default" href="https://danielalmazan.com/madrid-urna-a-urna/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Daniel Almazán">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Madrid, ballot to ballot">
+<meta property="og:description" content="How Madrid’s voting and turnout changed between the 2023 and 2026 general elections, census section by census section.">
+<meta property="og:url" content="https://danielalmazan.com/madrid-urna-a-urna/en/">
+<meta property="og:image" content="https://danielalmazan.com/madrid-urna-a-urna/social-en-a7d5652a43.png">
+<meta property="og:image:secure_url" content="https://danielalmazan.com/madrid-urna-a-urna/social-en-a7d5652a43.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Madrid, ballot to ballot · Voting shifts by census section">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Madrid, ballot to ballot">
+<meta name="twitter:description" content="How Madrid’s voting and turnout changed between the 2023 and 2026 general elections, census section by census section.">
+<meta name="twitter:image" content="https://danielalmazan.com/madrid-urna-a-urna/social-en-a7d5652a43.png">
+<link rel="icon" href="../assets/madrid-election-change/urnas.png" type="image/png">
+<link rel="stylesheet" href="../assets/madrid-elections-2023/maplibre-gl.css">
+<link rel="stylesheet" href="../assets/madrid-elections-2023/article.css">
+<link rel="stylesheet" href="../assets/madrid-election-change/story.css">
+<script src="../assets/madrid-elections-2023/maplibre-gl.js" defer></script>
+<script src="../assets/madrid-election-change/story.js" defer></script>
+</head>
+<body>
+<header class="page site-head story-head">
+  <div class="identity">
+    <a class="author-mark" href="https://danielalmazan.com/"><img src="../assets/madrid-election-change/daniel-mark.svg" width="19" height="19" alt="">Daniel Almazán</a>
+    <span class="brand-divider" aria-hidden="true">/</span>
+    <a class="project-wordmark" href="#inicio"><span data-copy="title">Madrid, de urna a urna</span><img src="../assets/madrid-election-change/urnas.png" width="23" height="23" alt=""></a>
+  </div>
+  <div class="language" id="language" aria-label="Idioma"><button type="button" lang="es" data-lang="es" aria-pressed="true">ES</button><button type="button" lang="en" data-lang="en" aria-pressed="false">EN</button></div>
+</header>
+<main id="inicio">
+  <div class="page hero story-hero">
+    <div class="kicker" data-copy="kicker">Madrid · Elecciones generales · 23J y 29N</div>
+    <h1 data-copy="title">Madrid, de urna a urna</h1>
+    <p class="dek" data-copy="dek">Cómo han cambiado el voto y la participación en las Elecciones Generales entre 2023 y 2026, sección a sección.</p>
+    <div class="date" data-copy="provisional">29N provisional · Corte del 30 de noviembre de 2026</div>
+    <a href="https://danielalmazan.com/elections/madrid_elections_2023.html?lang=en" id="original" data-copy="original">Leer Tres urnas, una ciudad ↗</a>
+  </div>
+  <section id="ciudad"><div class="page">
+    <div class="section-intro"><h2 data-copy="cityTitle">El cambio en la ciudad</h2><p id="city-analysis" aria-live="polite"></p></div>
+    <div id="city" class="city-overview">
+      <div id="city-gauges" class="city-gauges"></div>
+      <div class="constituency-chart">
+        <h3 data-copy="constituency">Circunscripción de Madrid · 29N</h3>
+        <div class="constituency-legend" aria-hidden="true"><span data-copy="voteShare">Voto válido</span><span data-copy="seats">Escaños</span></div>
+        <div id="constituency-results"></div>
+      </div>
+    </div>
+  </div></section>
+  <section id="mapa"><div class="page">
+    <div class="section-intro"><h2 data-copy="mapTitle">El mapa del cambio</h2><p data-copy="mapIntro">Selecciona una sección censal para ver cómo votó en las dos elecciones.</p></div>
+    <div class="controls" id="metrics" role="group" aria-label="Variable del mapa"></div>
+    <figure class="story-figure">
+      <div class="map-shell" id="story-map">
+        <div class="map" id="map" aria-label="Mapa electoral de Madrid" tabindex="0"></div>
+        <canvas id="swing-arrows" aria-hidden="true"></canvas>
+        <div class="loading" id="map-status" role="status"></div>
+        <div class="map-legend" id="legend"></div>
+      </div>
+      <figcaption data-copy="zoomHint">Usa dos dedos para acercarte en el móvil, o ⌘/Ctrl + rueda en escritorio.</figcaption>
+    </figure>
+    <div class="section-card" id="section-card" aria-live="polite" hidden></div>
+  </div></section>
+  <section id="distritos"><div class="page">
+    <div class="section-intro"><h2 data-copy="districtTitle">El margen, distrito a distrito</h2><p data-copy="districtIntro">El margen es el porcentaje de la derecha menos el de la izquierda.</p></div>
+    <div class="table-wrap">
+      <table id="district-results"><thead><tr>
+        <th scope="col"><button type="button" data-sort="district" data-copy="district">Distrito</button></th>
+        <th scope="col"><button type="button" data-sort="previous" data-copy="oldElection">23J 2023</button></th>
+        <th scope="col"><button type="button" data-sort="current" data-copy="newElection">29N 2026</button></th>
+        <th scope="col"><button type="button" data-sort="change" data-copy="change">Cambio</button></th>
+        <th scope="col" class="distribution-col" data-copy="distribution">Dispersión</th>
+      </tr></thead><tbody id="district-table"></tbody></table>
+    </div>
+    <p id="district-distribution-note" class="distribution-note" data-copy="distributionNote"></p>
+    <button type="button" id="toggle-districts" class="district-toggle" aria-controls="district-table" aria-expanded="false" data-copy="showDistricts">Mostrar todos los distritos</button>
+  </div></section>
+  <section id="relaciones"><div class="page">
+    <div class="section-intro"><h2 data-copy="scatterTitle">Participación, renta y cambio de voto</h2><p data-copy="scatterIntro">Cada punto representa una sección censal. Elige qué cambio quieres ver y con qué variable compararlo.</p></div>
+    <div class="scatter-controls">
+      <div class="segmented" id="scatter-axis" role="group" aria-label="Variable horizontal"></div>
+      <div class="controls" id="scatter-metrics" role="group" aria-label="Cambio electoral"></div>
+    </div>
+    <div class="chart-wrap">
+      <div class="chart-head"><h3 id="scatter-heading"></h3><p id="scatter-count"></p></div>
+      <div class="plot-frame"><canvas id="scatter" class="chart" role="img"></canvas><div id="plot-tooltip" hidden></div></div>
+    </div>
+  </div></section>
+  <section id="metodo"><div class="page">
+    <h2 data-copy="methodTitle">Fuentes y método</h2>
+    <div class="method-grid">
+      <div><p data-copy="blocks"></p><p id="boundary-note"></p><p data-copy="incomeNote"></p></div>
+      <div><p data-copy="sourceText"></p><div class="source-list">
+        <a href="https://datos.madrid.es/dataset/210278-0-elecciones-congreso-diputados" data-copy="source2023">Datos Abiertos de Madrid · 23J</a>
+        <a href="https://votomunicipal.es/madrid/madrid/secciones/?ubicacion=1" data-copy="sourceSections">Ministerio del Interior · votomunicipal.es</a>
+        <a href="https://politicacomparada.org/es/datos/resultados-29n-2026/" data-copy="sourceSeats">Política Comparada · votos y escaños del 29N</a>
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 · 29N</a>
+        <a href="https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176608&menu=resultados&idp=1254735976608" data-copy="incomeSource">INE · Atlas de renta</a>
+      </div></div>
+    </div>
+  </div></section>
+</main>
+<div data-dani-support data-project-es="Madrid, de urna a urna" data-project-en="Madrid, ballot to ballot"></div>
+<script src="https://danielalmazan.com/assets/site-footer/v1/site-footer.js" defer data-placement="auto" data-home="off"></script>
+<footer class="page story-footer">
+  <a class="author" href="https://danielalmazan.com/">danielalmazan.com</a>
+  <div class="credit"><span data-copy="footerCredit">Un proyecto de Daniel Almazán.</span> <a href="#metodo" data-copy="sources">Fuentes y método</a></div>
+  <a class="fbrand" href="#inicio"><span data-copy="title">Madrid, de urna a urna</span><img src="../assets/madrid-election-change/urnas.png" width="21" height="21" alt=""></a>
+</footer>
+</body>
+</html>
