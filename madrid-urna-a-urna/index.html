@@ -34,12 +34,8 @@
 <script src="assets/madrid-election-change/story.js" defer></script>
 </head>
 <body>
-<header class="page site-head story-head">
-  <div class="identity">
-    <a class="author-mark" href="https://danielalmazan.com/"><img src="assets/madrid-election-change/daniel-mark.svg" width="19" height="19" alt="">Daniel Almazán</a>
-    <span class="brand-divider" aria-hidden="true">/</span>
-    <a class="project-wordmark" href="#inicio"><span data-copy="title">Madrid, de urna a urna</span><img src="assets/madrid-election-change/urnas.png" width="23" height="23" alt=""></a>
-  </div>
+<header class="story-head">
+  <a class="project-wordmark" href="#inicio"><span data-copy="title">Madrid, de urna a urna</span><img src="assets/madrid-election-change/urnas.png" width="24" height="24" alt=""></a>
   <div class="language" id="language" aria-label="Idioma"><button type="button" lang="es" data-lang="es" aria-pressed="true">ES</button><button type="button" lang="en" data-lang="en" aria-pressed="false">EN</button></div>
 </header>
 <main id="inicio">
@@ -100,8 +96,8 @@
       <div class="plot-frame"><canvas id="scatter" class="chart" role="img"></canvas><div id="plot-tooltip" hidden></div></div>
     </div>
   </div></section>
-  <section id="metodo"><div class="page">
-    <h2 data-copy="methodTitle">Fuentes y método</h2>
+  <section id="metodo"><details class="page" id="method-details">
+    <summary><h2 data-copy="methodTitle">Fuentes y método</h2></summary>
     <div class="method-grid">
       <div><p data-copy="blocks"></p><p id="boundary-note"></p><p data-copy="incomeNote"></p></div>
       <div><p data-copy="sourceText"></p><div class="source-list">
@@ -112,13 +108,13 @@
         <a href="https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176608&menu=resultados&idp=1254735976608" data-copy="incomeSource">INE · Atlas de renta</a>
       </div></div>
     </div>
-  </div></section>
+  </details></section>
 </main>
 <div data-dani-support data-project-es="Madrid, de urna a urna" data-project-en="Madrid, ballot to ballot"></div>
-<script src="https://danielalmazan.com/assets/site-footer/v1/site-footer.js" defer data-placement="auto" data-home="off"></script>
+<script src="https://danielalmazan.com/assets/site-footer/v1/site-footer.js" defer data-placement="auto" data-home-anchor="header.story-head > a.project-wordmark"></script>
 <footer class="page story-footer">
   <a class="author" href="https://danielalmazan.com/">danielalmazan.com</a>
-  <div class="credit"><span data-copy="footerCredit">Un proyecto de Daniel Almazán.</span> <a href="#metodo" data-copy="sources">Fuentes y método</a></div>
+  <div class="credit"><span data-copy="footerCredit">Un proyecto de Daniel Almazán.</span> <a href="#metodo" id="method-link" data-copy="sources">Fuentes y método</a></div>
   <a class="fbrand" href="#inicio"><span data-copy="title">Madrid, de urna a urna</span><img src="assets/madrid-election-change/urnas.png" width="21" height="21" alt=""></a>
 </footer>
 </body>

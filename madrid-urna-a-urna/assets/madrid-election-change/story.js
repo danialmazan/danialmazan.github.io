@@ -506,6 +506,13 @@ function renderLanguage() {
 buttonGroup("metrics", Object.keys(metrics), "metric", applyMapMetric);
 buttonGroup("scatter-axis", ["turnoutAxis", "turnout2026Axis", "turnoutDeltaAxis", "incomeAxis"], "axis", renderScatter);
 buttonGroup("scatter-metrics", changeKeys, "scatter", renderScatter);
+function openMethod() {
+  byId("method-details").open = true;
+}
+
+byId("method-link").addEventListener("click", openMethod);
+if (location.hash === "#metodo") openMethod();
+
 byId("toggle-districts").addEventListener("click", () => {
   state.allDistricts = !state.allDistricts;
   renderDistricts();
