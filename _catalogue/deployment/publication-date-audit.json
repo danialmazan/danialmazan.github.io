@@ -959,6 +959,48 @@
       "published_at": "2026-11-30T16:48:01Z",
       "deployment_url": "https://github.com/danialmazan/a-todo-gasto/actions/runs/46465923110/job/142014632897",
       "date_basis": "successful GitHub Pages artifact deployment"
+    },
+    {
+      "id": "pensiones",
+      "repository": "danialmazan/danialmazan.github.io",
+      "path": "pensiones",
+      "branch": "master",
+      "commit": "932b3fbc005d3d32735b8718ebf76142998e1ac4",
+      "commit_url": "https://github.com/danialmazan/danialmazan.github.io/commit/932b3fbc005d3d32735b8718ebf76142998e1ac4",
+      "committed_at": "2026-12-05T12:22:33Z",
+      "message": "Publish Pensiones dashboard and social previews",
+      "published_files_changed": [
+        "pensiones/comparacion_medias.csv",
+        "pensiones/dashboard_assets/ECHARTS-LICENSE.txt",
+        "pensiones/dashboard_assets/GEIST-OFL.txt",
+        "pensiones/dashboard_assets/JAKARTA-OFL.txt",
+        "pensiones/dashboard_assets/author-mark.svg",
+        "pensiones/dashboard_assets/dashboard-finance.js",
+        "pensiones/dashboard_assets/dashboard-pensions.js",
+        "pensiones/dashboard_assets/dashboard-theme.js",
+        "pensiones/dashboard_assets/dashboard.css",
+        "pensiones/dashboard_assets/dashboard.js",
+        "pensiones/dashboard_assets/data.js",
+        "pensiones/dashboard_assets/echarts.min.js",
+        "pensiones/dashboard_assets/fonts/Geist.woff2",
+        "pensiones/dashboard_assets/fonts/PlusJakartaSans.woff2",
+        "pensiones/dashboard_assets/pensiones.svg",
+        "pensiones/dashboard_assets/site-footer.js",
+        "pensiones/datos_dashboard.json",
+        "pensiones/en/index.html",
+        "pensiones/financiacion_anual.csv",
+        "pensiones/financiacion_pensiones.csv",
+        "pensiones/fuentes_dashboard.csv",
+        "pensiones/index.html",
+        "pensiones/pensiones-social-en-9f37d4848b50.png",
+        "pensiones/pensiones-social-es-55f8fbe9e6dc.png",
+        "pensiones/pensiones_anuales.csv",
+        "pensiones/pib_anual.csv",
+        "pensiones/salarios_eacl_anuales.csv"
+      ],
+      "published_at": "2026-12-05T12:24:50Z",
+      "deployment_url": "https://github.com/danialmazan/danialmazan.github.io/actions/runs/47519385611/job/145672319810",
+      "date_basis": "successful Pages deployment of the latest changed published files"
     }
   ]
 }

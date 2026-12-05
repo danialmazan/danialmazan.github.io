@@ -372,6 +372,18 @@ sections:
       en: "Other projects and practical interactive tools"
       es: "Otros proyectos y herramientas interactivas prácticas"
     projects:
+      - id: pensiones
+        topics: ["people"]
+        format: {en: "Data explorer", es: "Explorador de datos"}
+        summary: {en: "Compare pensions with wages and see how Spain pays for them.", es: "Compara pensiones y salarios y descubre cómo se financian las pensiones en España."}
+        last_published: "2026-12-05"
+        title: {en: "Pensions", es: "Pensiones"}
+        description:
+          en: "Explore the Spanish public pension system, from the amounts people receive to the evolution of spending and how pensions are financed."
+          es: "Explora el sistema público de pensiones en España, desde las cuantías que se cobran hasta cómo evoluciona el gasto y cómo se financian las pensiones."
+        url: "https://danielalmazan.com/pensiones/"
+        url_en: "https://danielalmazan.com/pensiones/en/"
+        url_es: "https://danielalmazan.com/pensiones/"
       - id: a-todo-gasto
         topics: ["people"]
         format: {en: "Data explorer", es: "Explorador de datos"}
