@@ -111,7 +111,7 @@
   function readHash() {
     const raw=location.hash.slice(1),params=new URLSearchParams(raw);
     const requestedLanguage=new URLSearchParams(location.search).get('lang');
-    if(!params.has('lang'))state.lang=['es','en'].includes(requestedLanguage)?requestedLanguage:pageLanguage;
+    if(['es','en'].includes(requestedLanguage))state.lang=requestedLanguage;
     if(sections.includes(raw) || raw==='definitions' || raw==='methodology') {state.section=raw;return;}
     const legacy=params.get('tab');
     if(legacy) state.section=legacy==='salaries'?'distribution':sections.includes(legacy)?legacy:state.section;
@@ -124,12 +124,15 @@
     if(!params.has('financeMoney') && params.get('money')==='real') state.financeMoney='real';
     const regimes=unique(annual.map(r=>r.regime));
     if(regimes.includes(params.get('regime')))state.regime=params.get('regime');
+    const chartSection=chartFromLink()?.closest('[data-section]')?.dataset.section;
+    if(chartSection)state.section=chartSection;
   }
-  function writeHash() {
-    const params=new URLSearchParams(state);
-    const chart=chartFromLink();
-    if(chart?.closest('[data-section]')?.dataset.section===state.section)params.set('chart',chart.id);
-    history.replaceState(null,'',`${location.pathname}${location.search}#${params}`);
+  function saveState(anchor) {
+    const url=new URL(location.href);
+    url.searchParams.delete('lang');
+    if(anchor!==undefined)url.hash=anchor;
+    else if(url.hash.includes('='))url.hash=chartFromLink()?.id||(state.section==='compare'?'':state.section);
+    history.replaceState({...history.state,pensions:{...state}},'',url);
   }
   function syncIndex() {document.querySelectorAll('[data-section-link]').forEach(a=>{if(a.dataset.sectionLink===(state.section==='definitions'?'overview':state.section))a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}
   function syncControls(reason='') {
@@ -404,7 +407,7 @@
     syncControls(reason);
     const renderers={compare:renderCompare,overview:renderOverview,pensions:renderPensions,distribution:renderDistribution,flows:renderFlows,evolution:renderGrowth,finance:renderFinance};
     if(scope==='all')Object.values(renderers).forEach(fn=>fn());else renderers[scope]?.();
-    writeHash();
+    saveState();
     requestAnimationFrame(()=>charts.forEach((instance,id)=>{if($(id)?.clientWidth>0)instance.resize();}));
   }
   function blobDownload(blob, filename) {
@@ -464,15 +467,18 @@
 
   let sharingChart;
   function chartFromLink() {
-    const id=new URLSearchParams(location.hash.slice(1)).get('chart');
+    const fragment=location.hash.slice(1);
+    const id=fragment.includes('=')?new URLSearchParams(fragment).get('chart'):fragment;
     return id&&$(id)?.classList.contains('chart')?$(id):null;
   }
   function hostedEntry(language) {
     const canonical=document.querySelector('link[rel="canonical"]')?.href;
     if(!canonical||location.origin!==new URL(canonical).origin)return null;
-    const url=new URL(language==='en'?'/pensiones/en/':'/pensiones/',canonical);
-    url.search=location.search;
-    url.searchParams.delete('lang');
+    return new URL(language==='en'?'/pensiones/en/':'/pensiones/',canonical);
+  }
+  function shareUrl(anchor='') {
+    const url=hostedEntry(state.lang)||new URL(location.pathname,location.href);
+    url.hash=anchor;
     return url;
   }
   function navigateLanguage() {
@@ -489,12 +495,8 @@
     sharingChart=id;
     const node=$(id);
     const heading=node.closest('figure')?.querySelector('h3')?.textContent || document.title;
-    const url=hostedEntry(state.lang)||new URL(location.href);
+    const url=shareUrl(id);
     const publicLink=['https:','http:'].includes(url.protocol)&&!['localhost','0.0.0.0','[::1]'].includes(url.hostname)&&!url.hostname.startsWith('127.');
-    const params=new URLSearchParams(state);
-    params.set('section',node.closest('[data-section]').dataset.section);
-    params.set('chart',id);
-    url.hash=params.toString();
     const whatsapp=$('chart-share-whatsapp');
     const copy=$('chart-share-copy');
     const input=$('chart-share-url');
@@ -522,7 +524,7 @@
       }
     });
   }
-  function navigateTo(id) {if(!$(id))return;state.section=[...sections,'definitions','methodology'].includes(id)?id:state.section;syncIndex();writeHash();$(id)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});}
+  function navigateTo(id) {if(!$(id))return;state.section=[...sections,'definitions','methodology'].includes(id)?id:state.section;syncIndex();saveState(id==='compare'?'':id);$(id)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});}
   function setupEvents() {
     for(const [id,[key,scope]] of Object.entries(selectControls))$(id)?.addEventListener('change',e=>{state[key]=key.endsWith('Year')?Number(e.target.value):e.target.value;render('',scope);});
     document.querySelectorAll('button[data-control],button[data-pension-metric]').forEach(button=>button.addEventListener('click',()=>{
@@ -535,19 +537,24 @@
     }));
     document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href').slice(1);if($(id)){e.preventDefault();navigateTo(id);}}));
     $('download-data')?.addEventListener('click',exportCSV);
-    $('share-link')?.addEventListener('click',async()=>{writeHash();try{await navigator.clipboard.writeText(location.href);announce(t('Enlace copiado con los controles y la sección de lectura.','Link copied with your selections and current section.'));}catch{announce(t('Los controles están guardados en el enlace. Puedes copiar la dirección del navegador.','Your selections are saved in the URL. You can copy it from the address bar.'));}});
+    $('share-link')?.addEventListener('click',async()=>{
+      const url=shareUrl().href;
+      try{await navigator.clipboard.writeText(url);announce(t('Enlace del informe copiado.','Report link copied.'));}
+      catch{window.prompt(t('Copia el enlace del informe','Copy the report link'),url);}
+    });
     bindChartShare();
     document.addEventListener('toggle',e=>{if(e.target instanceof HTMLDetailsElement&&e.target.open&&e.target.querySelector('.chart'))requestAnimationFrame(()=>{const section=e.target.closest('[data-section]')?.dataset.section;render('',section||'all');});},true);
     window.addEventListener('hashchange',()=>{
       readHash();
+      if(navigateLanguage())return;
       const target=chartFromLink()||$(state.section);
       render();
       target?.scrollIntoView({block:'start'});
     });
     let resize;window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(()=>render(),140);});
-    if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{const active=entries.filter(e=>e.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top)[0];if(active&&state.section!==active.target.id){state.section=active.target.id;syncIndex();writeHash();}},{rootMargin:'-18% 0px -63% 0px'});document.querySelectorAll('[data-section]').forEach(node=>observer.observe(node));}
+    if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{const active=entries.filter(e=>e.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top)[0];if(active&&state.section!==active.target.id){state.section=active.target.id;syncIndex();}},{rootMargin:'-18% 0px -63% 0px'});document.querySelectorAll('[data-section]').forEach(node=>observer.observe(node));}
   }
-  function init() {const hadHash=Boolean(location.hash);registerTranslations();readHash();const initial=state.section, target=chartFromLink()||$(initial);if(navigateLanguage())return;applyLanguage();setupEvents();if(!bridgeFor(reportYear)){announce(t('No hay datos anuales compatibles. Revisa el archivo de datos.','Compatible annual data is missing. Check the data file.'));return;}render();document.body.classList.add('ready');if(hadHash&&(initial!=='compare'||target!==$(initial)))Promise.resolve(document.fonts?.ready).then(()=>target?.scrollIntoView({block:'start'}));}
+  function init() {const hadHash=Boolean(location.hash);Object.assign(state,history.state?.pensions);registerTranslations();readHash();const initial=state.section, target=chartFromLink()||$(initial);if(navigateLanguage())return;applyLanguage();setupEvents();if(!bridgeFor(reportYear)){announce(t('No hay datos anuales compatibles. Revisa el archivo de datos.','Compatible annual data is missing. Check the data file.'));return;}render();document.body.classList.add('ready');if(hadHash&&(initial!=='compare'||target!==$(initial)))Promise.resolve(document.fonts?.ready).then(()=>target?.scrollIntoView({block:'start'}));}
   window.PENSION_DASHBOARD=Object.freeze({pensionRows,pensionSummary,csvText,getState:()=>({...state}),redraw:()=>render()});
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();

@@ -79,6 +79,10 @@ html{scroll-padding-top:66px}
 .comparison-explainer{max-width:none}
 #pensions{padding-bottom:24px}
 #pensions>figure:last-child{margin-bottom:0}
+@media(max-width:600px){
+  .author-home{min-width:32px;min-height:32px}
+  .author-home span{display:none}
+}
 @media(max-width:700px){
   .site-identity{gap:7px}
   .author-home{font-size:11px;gap:4px}
