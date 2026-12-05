@@ -283,7 +283,7 @@ sections:
         summary:
           en: "Explore how Madrid voted in the 2023 and 2026 general elections."
           es: "Explora cómo votó Madrid en las generales de 2023 y 2026."
-        last_published: "2026-11-30"
+        last_published: "2026-12-01"
         title: {en: "Madrid, ballot to ballot", es: "Madrid, de urna a urna"}
         description:
           en: "Interactive maps of turnout and voting shifts in Madrid between the 2023 and 2026 general elections, census section by census section."
@@ -326,7 +326,7 @@ sections:
         topics: ["games"]
         format: {en: "Football trivia", es: "Trivial de fútbol"}
         summary: {en: "Guess the player or complete the lineup.", es: "Adivina el jugador o completa la alineación."}
-        last_published: "2026-09-21"
+        last_published: "2026-12-03"
         title: {en: "Leo Guessi", es: "Leo Guessi"}
         description:
           en: "Player of the Day, Lineup of the Day, and other games. Can you guess it?"
@@ -336,7 +336,7 @@ sections:
         topics: ["games"]
         format: {en: "Geography game", es: "Juego de geografía"}
         summary: {en: "Recognise the silhouette, then place it on the map.", es: "Reconoce la silueta y sitúala en el mapa."}
-        last_published: "2026-11-28"
+        last_published: "2026-12-04"
         title: {en: "The Mapfather", es: "The Mapfather"}
         description:
           en: "Guess the country from its silhouette, then place it on a map. A new challenge every day."
@@ -357,7 +357,7 @@ sections:
         topics: ["games"]
         format: {en: "Flag puzzles", es: "Juegos de banderas"}
         summary: {en: "Four ways to test how well you know your flags.", es: "Pon a prueba cuánto sabes de banderas con cuatro juegos."}
-        last_published: "2026-11-28"
+        last_published: "2026-12-03"
         title: {en: "Flag Bag", es: "Flag Bag"}
         description:
           en: "Four flag guessing games. Identify flags, compare colours, zoom in or pick the right flag. Daily challenges and 10-round games."
@@ -372,6 +372,18 @@ sections:
       en: "Other projects and practical interactive tools"
       es: "Otros proyectos y herramientas interactivas prácticas"
     projects:
+      - id: vaya-tela
+        topics: ["climate"]
+        format: {en: "Interactive explainer", es: "Especial interactivo"}
+        summary: {en: "Why the same coat isn’t enough at the bus stop but is too much on the train.", es: "Por qué el mismo abrigo se queda corto en la parada y te sobra en el metro."}
+        last_published: "2026-12-05"
+        title: {en: "Vaya tela", es: "Vaya tela"}
+        description:
+          en: "An interactive explainer on the physics of what you wear: how your body makes and loses heat, why still air is what keeps you warm, and what wind, standing still, humidity and sun do to it."
+          es: "Un especial interactivo sobre la física de lo que llevas puesto: cómo produce y pierde calor el cuerpo, por qué lo que abriga es el aire quieto y qué le hacen el viento, estar quieto, la humedad y el sol."
+        url: "https://danielalmazan.com/vaya-tela/"
+        url_en: "https://danielalmazan.com/vaya-tela/en/"
+        url_es: "https://danielalmazan.com/vaya-tela/"
       - id: pensiones
         topics: ["people"]
         format: {en: "Data explorer", es: "Explorador de datos"}
@@ -443,7 +455,7 @@ sections:
         url: "https://danielalmazan.com/salary-calculator-2026/"
 
 homepage:
-  featured: ["a-todo-gasto", "por-decreto", "chip-happens"]
+  featured: ["vaya-tela", "a-todo-gasto", "por-decreto"]
 topics:
   all: {en: "All", es: "Todo"}
   places: {en: "Places", es: "Lugares"}
