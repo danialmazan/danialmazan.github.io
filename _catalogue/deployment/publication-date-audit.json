@@ -2,6 +2,18 @@
   "definition": "Most recent deployed website content change, scoped to the linked page; never the date of its data.",
   "projects": [
     {
+      "id": "gato-se-hace",
+      "repository": "danialmazan/gato-se-hace",
+      "path": "",
+      "branch": "main",
+      "commit": "92a9476721a29e07494a411ccffed6010254d90d",
+      "commit_url": "https://github.com/danialmazan/gato-se-hace/commit/92a9476721a29e07494a411ccffed6010254d90d",
+      "message": "Publish Gato se hace, the Madrid census atlas",
+      "published_at": "2026-12-12T10:19:11Z",
+      "deployment_url": "https://github.com/danialmazan/gato-se-hace/actions/runs/48962422997",
+      "date_basis": "successful GitHub Pages artifact deployment"
+    },
+    {
       "id": "de-aqui-para-alla",
       "repository": "danialmazan/de-aqui-para-alla",
       "path": "",

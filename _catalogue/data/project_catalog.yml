@@ -372,6 +372,18 @@ sections:
       en: "Other projects and practical interactive tools"
       es: "Otros proyectos y herramientas interactivas prácticas"
     projects:
+      - id: gato-se-hace
+        topics: ["places", "people"]
+        format: {en: "Interactive atlas", es: "Atlas interactivo"}
+        summary: {en: "Where Madrid’s residents were born and how the city has changed, section by section.", es: "Dónde nacieron los madrileños y cómo ha cambiado la ciudad, sección a sección."}
+        last_published: "2026-12-12"
+        title: {en: "Gato se hace", es: "Gato se hace"}
+        description:
+          en: "Explore birthplace and nationality across Madrid’s census sections from 2007 to 2026."
+          es: "Explora el lugar de nacimiento y la nacionalidad por sección censal en Madrid entre 2007 y 2026."
+        url: "https://danielalmazan.com/gato-se-hace/"
+        url_en: "https://danielalmazan.com/gato-se-hace/en/"
+        url_es: "https://danielalmazan.com/gato-se-hace/"
       - id: vaya-tela
         topics: ["climate"]
         format: {en: "Interactive explainer", es: "Especial interactivo"}
@@ -455,7 +467,7 @@ sections:
         url: "https://danielalmazan.com/salary-calculator-2026/"
 
 homepage:
-  featured: ["vaya-tela", "a-todo-gasto", "por-decreto"]
+  featured: ["gato-se-hace", "vaya-tela", "a-todo-gasto"]
 topics:
   all: {en: "All", es: "Todo"}
   places: {en: "Places", es: "Lugares"}
