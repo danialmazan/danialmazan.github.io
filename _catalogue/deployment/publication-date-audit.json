@@ -2,6 +2,19 @@
   "definition": "Most recent deployed website content change, scoped to the linked page; never the date of its data.",
   "projects": [
     {
+      "id": "viendo-pasar-el-tiempo",
+      "repository": "danialmazan/viendo-pasar-el-tiempo",
+      "path": "",
+      "branch": "main",
+      "commit": "77c1eb4b32a2a063ceaef41c617d43196c29f30e",
+      "commit_url": "https://github.com/danialmazan/viendo-pasar-el-tiempo/commit/77c1eb4b32a2a063ceaef41c617d43196c29f30e",
+      "committed_at": "2026-12-13T11:01:53+01:00",
+      "message": "Publish Viendo pasar el tiempo, a bilingual exhibition of Madrid from 1622 to today",
+      "published_at": "2026-12-13T10:03:46Z",
+      "deployment_url": "https://github.com/danialmazan/viendo-pasar-el-tiempo/actions/runs/49096020984/job/151023232819",
+      "date_basis": "successful GitHub Pages artifact deployment"
+    },
+    {
       "id": "gato-se-hace",
       "repository": "danialmazan/gato-se-hace",
       "path": "",
