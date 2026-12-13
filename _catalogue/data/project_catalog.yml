@@ -372,6 +372,18 @@ sections:
       en: "Other projects and practical interactive tools"
       es: "Otros proyectos y herramientas interactivas prácticas"
     projects:
+      - id: rufillo-3d
+        topics: ["technology"]
+        format: {en: "3D portrait", es: "Retrato en 3D"}
+        summary: {en: "Spread Rufillo’s wings and explore a budgerigar in 3D.", es: "Despliega las alas de Rufillo y explora al periquito en 3D."}
+        last_published: "2026-12-13"
+        title: {en: "Rufillo", es: "Rufillo"}
+        description:
+          en: "Rotate a pearl-grey budgerigar, change his plumage and explore nine features from crown to claws."
+          es: "Gira a un periquito gris perla, cambia su plumaje y explora nueve rasgos desde la coronilla hasta las garras."
+        url: "https://danielalmazan.com/rufillo-3d/"
+        url_en: "https://danielalmazan.com/rufillo-3d/en/"
+        url_es: "https://danielalmazan.com/rufillo-3d/"
       - id: viendo-pasar-el-tiempo
         topics: ["places"]
         format: {en: "Interactive exhibition", es: "Exposición interactiva"}
@@ -481,7 +493,7 @@ sections:
         url: "https://danielalmazan.com/salary-calculator-2026/"
 
 homepage:
-  featured: ["viendo-pasar-el-tiempo", "gato-se-hace", "vaya-tela"]
+  featured: ["viendo-pasar-el-tiempo", "rufillo-3d", "gato-se-hace"]
 topics:
   all: {en: "All", es: "Todo"}
   places: {en: "Places", es: "Lugares"}

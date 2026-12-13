@@ -2,6 +2,31 @@
   "definition": "Most recent deployed website content change, scoped to the linked page; never the date of its data.",
   "projects": [
     {
+      "id": "rufillo-3d",
+      "repository": "danialmazan/rufillo-3d",
+      "path": "",
+      "branch": "main",
+      "commit": "af4d632217ae49b3613562f7235f9057c8786ece",
+      "commit_url": "https://github.com/danialmazan/rufillo-3d/commit/af4d632217ae49b3613562f7235f9057c8786ece",
+      "committed_at": "2026-12-13T22:01:09Z",
+      "message": "Publish Rufillo in Spanish and English",
+      "published_files_changed": [
+        "assets/cormorant-garamond-latin-wght-italic-C-nL33vl.woff2",
+        "assets/cormorant-garamond-latin-wght-normal-CUoBjw-S.woff2",
+        "assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
+        "assets/index-C2rV2BPe.js",
+        "assets/index-Oza9JO86.css",
+        "en/index.html",
+        "feather.svg",
+        "index.html",
+        "rufillo-en.jpg",
+        "rufillo-es.jpg"
+      ],
+      "published_at": "2026-12-13T22:02:07Z",
+      "deployment_url": "https://github.com/danialmazan/rufillo-3d/actions/runs/49169729626/job/151257567851",
+      "date_basis": "successful Pages deployment of the latest changed published files"
+    },
+    {
       "id": "viendo-pasar-el-tiempo",
       "repository": "danialmazan/viendo-pasar-el-tiempo",
       "path": "",
