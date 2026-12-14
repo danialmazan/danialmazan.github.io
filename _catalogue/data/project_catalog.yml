@@ -372,6 +372,18 @@ sections:
       en: "Other projects and practical interactive tools"
       es: "Otros proyectos y herramientas interactivas prácticas"
     projects:
+      - id: usted-esta-aqui
+        topics: ["technology"]
+        format: {en: "The Solar System in 3D", es: "El sistema solar en 3D"}
+        summary: {en: "Explore 35 worlds, compare their sizes and follow their orbits.", es: "Explora 35 mundos, compara sus tamaños y sigue sus órbitas."}
+        last_published: "2026-12-14"
+        title: {en: "You Are Here", es: "Usted está aquí"}
+        description:
+          en: "Explore the Solar System in 3D, compare 35 worlds to scale and follow their orbits."
+          es: "Recorre el sistema solar en 3D, compara 35 mundos a escala y sigue sus órbitas."
+        url: "https://danielalmazan.com/usted-esta-aqui/"
+        url_en: "https://danielalmazan.com/usted-esta-aqui/en/"
+        url_es: "https://danielalmazan.com/usted-esta-aqui/"
       - id: rufillo-3d
         topics: ["technology"]
         format: {en: "3D portrait", es: "Retrato en 3D"}
@@ -493,7 +505,7 @@ sections:
         url: "https://danielalmazan.com/salary-calculator-2026/"
 
 homepage:
-  featured: ["viendo-pasar-el-tiempo", "rufillo-3d", "gato-se-hace"]
+  featured: ["usted-esta-aqui", "viendo-pasar-el-tiempo", "rufillo-3d"]
 topics:
   all: {en: "All", es: "Todo"}
   places: {en: "Places", es: "Lugares"}
