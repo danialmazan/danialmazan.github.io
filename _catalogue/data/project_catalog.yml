@@ -176,6 +176,18 @@ sections:
         url: "https://danielalmazan.com/di-mi-nombre/"
         url_en: "https://danielalmazan.com/di-mi-nombre/en/"
         url_es: "https://danielalmazan.com/di-mi-nombre/"
+      - id: los-ninios-pa-cuando
+        topics: ["people", "places"]
+        format: {en: "Data story", es: "Historia con datos"}
+        summary: {en: "Find out whether women have children later, have fewer or have none.", es: "Descubre si las mujeres tienen los hijos más tarde, tienen menos o no tienen ninguno."}
+        last_published: "2026-12-18"
+        title: {en: "¿Y los niños pa’ cuándo?", es: "¿Y los niños pa’ cuándo?"}
+        description:
+          en: "Fertility in Spain since 1922, chart by chart: at what age women have children, how many they have and want, and how it varies by education, country of birth and region, with official INE data."
+          es: "La fecundidad en España desde 1922, gráfico a gráfico: a qué edad se tienen los hijos, cuántos se tienen y cuántos se quieren, y cómo cambia según los estudios, el país de nacimiento y la comunidad autónoma, con datos oficiales del INE."
+        url: "https://danielalmazan.com/los-ninios-pa-cuando/"
+        url_en: "https://danielalmazan.com/los-ninios-pa-cuando/en/"
+        url_es: "https://danielalmazan.com/los-ninios-pa-cuando/"
       - id: riesgo-laboral
         topics: ["people", "places"]
         format: {en: "Data story", es: "Historia con datos"}
@@ -505,7 +517,7 @@ sections:
         url: "https://danielalmazan.com/salary-calculator-2026/"
 
 homepage:
-  featured: ["usted-esta-aqui", "viendo-pasar-el-tiempo", "rufillo-3d"]
+  featured: ["los-ninios-pa-cuando", "usted-esta-aqui", "viendo-pasar-el-tiempo"]
 topics:
   all: {en: "All", es: "Todo"}
   places: {en: "Places", es: "Lugares"}

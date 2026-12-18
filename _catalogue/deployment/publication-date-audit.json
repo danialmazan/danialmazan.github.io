@@ -2,56 +2,6 @@
   "definition": "Most recent deployed website content change, scoped to the linked page; never the date of its data.",
   "projects": [
     {
-      "id": "rufillo-3d",
-      "repository": "danialmazan/rufillo-3d",
-      "path": "",
-      "branch": "main",
-      "commit": "af4d632217ae49b3613562f7235f9057c8786ece",
-      "commit_url": "https://github.com/danialmazan/rufillo-3d/commit/af4d632217ae49b3613562f7235f9057c8786ece",
-      "committed_at": "2026-12-13T22:01:09Z",
-      "message": "Publish Rufillo in Spanish and English",
-      "published_files_changed": [
-        "assets/cormorant-garamond-latin-wght-italic-C-nL33vl.woff2",
-        "assets/cormorant-garamond-latin-wght-normal-CUoBjw-S.woff2",
-        "assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
-        "assets/index-C2rV2BPe.js",
-        "assets/index-Oza9JO86.css",
-        "en/index.html",
-        "feather.svg",
-        "index.html",
-        "rufillo-en.jpg",
-        "rufillo-es.jpg"
-      ],
-      "published_at": "2026-12-13T22:02:07Z",
-      "deployment_url": "https://github.com/danialmazan/rufillo-3d/actions/runs/49169729626/job/151257567851",
-      "date_basis": "successful Pages deployment of the latest changed published files"
-    },
-    {
-      "id": "viendo-pasar-el-tiempo",
-      "repository": "danialmazan/viendo-pasar-el-tiempo",
-      "path": "",
-      "branch": "main",
-      "commit": "77c1eb4b32a2a063ceaef41c617d43196c29f30e",
-      "commit_url": "https://github.com/danialmazan/viendo-pasar-el-tiempo/commit/77c1eb4b32a2a063ceaef41c617d43196c29f30e",
-      "committed_at": "2026-12-13T11:01:53+01:00",
-      "message": "Publish Viendo pasar el tiempo, a bilingual exhibition of Madrid from 1622 to today",
-      "published_at": "2026-12-13T10:03:46Z",
-      "deployment_url": "https://github.com/danialmazan/viendo-pasar-el-tiempo/actions/runs/49096020984/job/151023232819",
-      "date_basis": "successful GitHub Pages artifact deployment"
-    },
-    {
-      "id": "gato-se-hace",
-      "repository": "danialmazan/gato-se-hace",
-      "path": "",
-      "branch": "main",
-      "commit": "92a9476721a29e07494a411ccffed6010254d90d",
-      "commit_url": "https://github.com/danialmazan/gato-se-hace/commit/92a9476721a29e07494a411ccffed6010254d90d",
-      "message": "Publish Gato se hace, the Madrid census atlas",
-      "published_at": "2026-12-12T10:19:11Z",
-      "deployment_url": "https://github.com/danialmazan/gato-se-hace/actions/runs/48962422997",
-      "date_basis": "successful GitHub Pages artifact deployment"
-    },
-    {
       "id": "de-aqui-para-alla",
       "repository": "danialmazan/de-aqui-para-alla",
       "path": "",
@@ -209,9 +159,9 @@
       "commit_url": "https://github.com/danialmazan/where-do-you-fit-spain/commit/73addc4ae3760d1a72ed86d54c6e09b6f5edca8a",
       "committed_at": "2026-09-07T15:34:08Z",
       "message": "Fix keyboard age entry",
-      "published_at": "2026-09-07T15:34:38Z",
-      "deployment_url": "https://github.com/danialmazan/where-do-you-fit-spain/actions/runs/34138976772/job/101796408544",
-      "date_basis": "successful GitHub Pages artifact deployment"
+      "published_at": "2026-09-07T15:34:13Z",
+      "deployment_url": "https://api.github.com/repos/danialmazan/where-do-you-fit-spain/deployments/6311834809",
+      "date_basis": "superseded GitHub Pages artifact deployment"
     },
     {
       "id": "metro-madrid-demand",
@@ -283,9 +233,9 @@
       "commit_url": "https://github.com/danialmazan/airport-to-tower/commit/fd7be578397a7b4b19cfb2d938bc288a1f994edb",
       "committed_at": "2026-09-17T07:58:13Z",
       "message": "Align desktop content with full-width ranking",
-      "published_at": "2026-09-17T07:59:03Z",
-      "deployment_url": "https://github.com/danialmazan/airport-to-tower/actions/runs/35197207732/job/105123268480",
-      "date_basis": "successful GitHub Pages artifact deployment"
+      "published_at": "2026-09-17T07:58:49Z",
+      "deployment_url": "https://api.github.com/repos/danialmazan/airport-to-tower/deployments/6498225811",
+      "date_basis": "superseded GitHub Pages artifact deployment"
     },
     {
       "id": "debi-sacar-mas-votos",
@@ -1205,6 +1155,64 @@
       "published_at": "2026-12-14T18:25:55Z",
       "deployment_url": "https://github.com/danialmazan/usted-esta-aqui/actions/runs/49359822337/job/151904219233",
       "date_basis": "successful Pages deployment of the latest changed published files"
+    },
+    {
+      "id": "rufillo-3d",
+      "repository": "danialmazan/rufillo-3d",
+      "path": "",
+      "branch": "main",
+      "commit": "203422d7ada73a5a75d085873e2f7ccbcbf8964d",
+      "commit_url": "https://github.com/danialmazan/rufillo-3d/commit/203422d7ada73a5a75d085873e2f7ccbcbf8964d",
+      "committed_at": "2026-12-13T22:26:41Z",
+      "message": "Play Sunny from the side controls, combine help and sources and align tooltips",
+      "published_files_changed": [
+        "assets/index-CS1miKsU.js",
+        "assets/index-CoWfdxXw.css",
+        "en/index.html",
+        "index.html"
+      ],
+      "published_at": "2026-12-13T22:27:11Z",
+      "deployment_url": "https://github.com/danialmazan/rufillo-3d/actions/runs/49172441892/job/151266187473",
+      "date_basis": "successful Pages deployment of the latest changed published files"
+    },
+    {
+      "id": "gato-se-hace",
+      "repository": "danialmazan/gato-se-hace",
+      "path": "",
+      "branch": "main",
+      "commit": "1b45d9a8e8ee266abfb62739dbe4296d28110a1f",
+      "commit_url": "https://github.com/danialmazan/gato-se-hace/commit/1b45d9a8e8ee266abfb62739dbe4296d28110a1f",
+      "committed_at": "2026-12-12T11:21:30Z",
+      "message": "Shrink sharing images so WhatsApp shows the preview",
+      "published_at": "2026-12-12T11:22:12Z",
+      "deployment_url": "https://github.com/danialmazan/gato-se-hace/actions/runs/48968155965/job/150612662011",
+      "date_basis": "successful GitHub Pages artifact deployment"
+    },
+    {
+      "id": "viendo-pasar-el-tiempo",
+      "repository": "danialmazan/viendo-pasar-el-tiempo",
+      "path": "",
+      "branch": "main",
+      "commit": "38f13c726a4231f7d57b3edec924967eb36c9b88",
+      "commit_url": "https://github.com/danialmazan/viendo-pasar-el-tiempo/commit/38f13c726a4231f7d57b3edec924967eb36c9b88",
+      "committed_at": "2026-12-13T21:28:04Z",
+      "message": "Serve close-zoom aerials across Madrid and reduce mobile map downloads",
+      "published_at": "2026-12-13T21:31:31Z",
+      "deployment_url": "https://github.com/danialmazan/viendo-pasar-el-tiempo/actions/runs/49166361156/job/151247038723",
+      "date_basis": "successful GitHub Pages artifact deployment"
+    },
+    {
+      "id": "los-ninios-pa-cuando",
+      "repository": "danialmazan/los-ninios-pa-cuando",
+      "path": "",
+      "branch": "main",
+      "commit": "d121292555ff885fe88bbc363b1c455a8534f70c",
+      "commit_url": "https://github.com/danialmazan/los-ninios-pa-cuando/commit/d121292555ff885fe88bbc363b1c455a8534f70c",
+      "committed_at": "2026-12-18T09:05:08Z",
+      "message": "Add the posts for LinkedIn and X, and the credits for going public",
+      "published_at": "2026-12-18T09:08:04Z",
+      "deployment_url": "https://github.com/danialmazan/los-ninios-pa-cuando/actions/runs/50262736828/job/155026450310",
+      "date_basis": "successful GitHub Pages artifact deployment"
     }
   ]
 }
