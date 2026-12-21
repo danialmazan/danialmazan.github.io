@@ -529,7 +529,7 @@ sections:
         url: "https://danielalmazan.com/salary-calculator-2026/"
 
 homepage:
-  featured: ["los-ninios-pa-cuando", "usted-esta-aqui", "viendo-pasar-el-tiempo"]
+  featured: ["gota-a-gota", "los-ninios-pa-cuando", "usted-esta-aqui"]
 topics:
   all: {en: "All", es: "Todo"}
   places: {en: "Places", es: "Lugares"}

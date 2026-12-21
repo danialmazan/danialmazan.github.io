@@ -1010,20 +1010,18 @@
       "repository": "danialmazan/danialmazan.github.io",
       "path": "gota-a-gota",
       "branch": "master",
-      "commit": "d6685899c62760196212f6c65df13524e37cf79c",
-      "commit_url": "https://github.com/danialmazan/danialmazan.github.io/commit/d6685899c62760196212f6c65df13524e37cf79c",
-      "committed_at": "2026-12-21T12:58:20Z",
-      "message": "Update Gota a gota: icon after the title, phone buttons stacked",
+      "commit": "6d25915f9a34d53c5b42c57e32b8abaf8c331493",
+      "commit_url": "https://github.com/danialmazan/danialmazan.github.io/commit/6d25915f9a34d53c5b42c57e32b8abaf8c331493",
+      "committed_at": "2026-12-21T14:31:23Z",
+      "message": "Update Gota a gota: the planet's zoom stops before its image blurs",
       "published_files_changed": [
-        "gota-a-gota/assets/FlatView-D8e_3-Hv.js",
-        "gota-a-gota/assets/main-0gsZq2FZ.js",
-        "gota-a-gota/assets/main-C4aFrUrQ.css",
-        "gota-a-gota/assets/main-DEQHR4S9.css",
+        "gota-a-gota/assets/FlatView-D1lGF034.js",
+        "gota-a-gota/assets/main-DkqSx2eZ.js",
         "gota-a-gota/en/index.html",
         "gota-a-gota/index.html"
       ],
-      "published_at": "2026-12-21T13:00:17Z",
-      "deployment_url": "https://github.com/danialmazan/danialmazan.github.io/actions/runs/50805784822/job/156791760041",
+      "published_at": "2026-12-21T14:33:29Z",
+      "deployment_url": "https://github.com/danialmazan/danialmazan.github.io/actions/runs/50822977200/job/156850879601",
       "date_basis": "successful Pages deployment of the latest changed published files"
     },
     {
