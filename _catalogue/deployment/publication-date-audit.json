@@ -89,9 +89,9 @@
       "commit_url": "https://github.com/danialmazan/madrid-rail-density/commit/67f54776acb20a535cd16377956af47b0e91ebc0",
       "committed_at": "2026-09-20T18:14:41Z",
       "message": "Normalize Spanish station display names",
-      "published_at": "2026-09-20T18:15:28Z",
-      "deployment_url": "https://github.com/danialmazan/madrid-rail-density/actions/runs/35528434301/job/106124659603",
-      "date_basis": "successful GitHub Pages artifact deployment"
+      "published_at": "2026-09-20T18:15:12Z",
+      "deployment_url": "https://api.github.com/repos/danialmazan/madrid-rail-density/deployments/6556045700",
+      "date_basis": "superseded GitHub Pages artifact deployment"
     },
     {
       "id": "madrid-income-rail-access",
@@ -1006,6 +1006,27 @@
       "date_basis": "successful Pages deployment of the latest changed published files"
     },
     {
+      "id": "gota-a-gota",
+      "repository": "danialmazan/danialmazan.github.io",
+      "path": "gota-a-gota",
+      "branch": "master",
+      "commit": "d6685899c62760196212f6c65df13524e37cf79c",
+      "commit_url": "https://github.com/danialmazan/danialmazan.github.io/commit/d6685899c62760196212f6c65df13524e37cf79c",
+      "committed_at": "2026-12-21T12:58:20Z",
+      "message": "Update Gota a gota: icon after the title, phone buttons stacked",
+      "published_files_changed": [
+        "gota-a-gota/assets/FlatView-D8e_3-Hv.js",
+        "gota-a-gota/assets/main-0gsZq2FZ.js",
+        "gota-a-gota/assets/main-C4aFrUrQ.css",
+        "gota-a-gota/assets/main-DEQHR4S9.css",
+        "gota-a-gota/en/index.html",
+        "gota-a-gota/index.html"
+      ],
+      "published_at": "2026-12-21T13:00:17Z",
+      "deployment_url": "https://github.com/danialmazan/danialmazan.github.io/actions/runs/50805784822/job/156791760041",
+      "date_basis": "successful Pages deployment of the latest changed published files"
+    },
+    {
       "id": "usted-esta-aqui",
       "repository": "danialmazan/usted-esta-aqui",
       "path": "",
@@ -1206,12 +1227,12 @@
       "repository": "danialmazan/los-ninios-pa-cuando",
       "path": "",
       "branch": "main",
-      "commit": "d121292555ff885fe88bbc363b1c455a8534f70c",
-      "commit_url": "https://github.com/danialmazan/los-ninios-pa-cuando/commit/d121292555ff885fe88bbc363b1c455a8534f70c",
-      "committed_at": "2026-12-18T09:05:08Z",
-      "message": "Add the posts for LinkedIn and X, and the credits for going public",
-      "published_at": "2026-12-18T09:08:04Z",
-      "deployment_url": "https://github.com/danialmazan/los-ninios-pa-cuando/actions/runs/50262736828/job/155026450310",
+      "commit": "dc9f7a307a0bae51ee31f7271e5a716d40fb1a27",
+      "commit_url": "https://github.com/danialmazan/los-ninios-pa-cuando/commit/dc9f7a307a0bae51ee31f7271e5a716d40fb1a27",
+      "committed_at": "2026-12-18T10:12:54Z",
+      "message": "Draw the posts for LinkedIn and X in the light theme",
+      "published_at": "2026-12-18T10:15:53Z",
+      "deployment_url": "https://github.com/danialmazan/los-ninios-pa-cuando/actions/runs/50273733070/job/155063705869",
       "date_basis": "successful GitHub Pages artifact deployment"
     }
   ]

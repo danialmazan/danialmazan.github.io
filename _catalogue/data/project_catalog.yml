@@ -384,6 +384,18 @@ sections:
       en: "Other projects and practical interactive tools"
       es: "Otros proyectos y herramientas interactivas prácticas"
     projects:
+      - id: gota-a-gota
+        topics: ["climate", "places"]
+        format: {en: "Interactive 3D map", es: "Mapa 3D interactivo"}
+        summary: {en: "Let a raindrop fall on real terrain and follow it to the sea.", es: "Deja caer una gota de lluvia sobre el relieve real y síguela hasta el mar."}
+        last_published: "2026-12-21"
+        title: {en: "Every Drop", es: "Gota a gota"}
+        description:
+          en: "If a drop of rain falls anywhere on Earth, where does it go? Follow it downhill over real terrain, from stream to river to the sea, in the Alps, the Andes, the Grand Canyon, the Okavango and on the whole planet."
+          es: "Si una gota de lluvia cae en cualquier lugar de la Tierra, ¿adónde va? Síguela cuesta abajo por el relieve real, de arroyo en río y hasta el mar, en los Alpes, los Andes, el Gran Cañón, el Okavango y en todo el planeta."
+        url: "https://danielalmazan.com/gota-a-gota/"
+        url_en: "https://danielalmazan.com/gota-a-gota/en/"
+        url_es: "https://danielalmazan.com/gota-a-gota/"
       - id: usted-esta-aqui
         topics: ["technology"]
         format: {en: "The Solar System in 3D", es: "El sistema solar en 3D"}
