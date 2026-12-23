@@ -267,6 +267,16 @@ sections:
     url_es: "https://danielalmazan.com/elections/?lang=es"
     description: {en: "Projects with election data", es: "Proyectos con datos electorales"}
     projects:
+      - id: turno-de-palabra
+        topics: ["elections"]
+        format: {en: "Data explorer", es: "Explorador de datos"}
+        summary: {en: "Who talks about what in Spain’s Congress, and how they vote.", es: "Quién habla de qué en el Congreso, y qué vota."}
+        last_published: "2026-12-23"
+        title: {en: "Turno de palabra", es: "Turno de palabra"}
+        description:
+          en: "Search any word said in Spain’s Congress and see which parties and deputies use it, when and in which sentence. With topics, votes, profiles of every deputy and how the chair keeps order. In Spanish."
+          es: "Busca cualquier palabra dicha en el Congreso y descubre qué partidos y diputados la usan, cuándo y en qué frase. Con temas, votaciones, el perfil de cada diputado y cómo mantiene el orden la Presidencia."
+        url: "https://danielalmazan.com/turno-de-palabra/"
       - id: por-decreto
         topics: ["elections"]
         format: {en: "Data explorer", es: "Explorador de datos"}
@@ -529,7 +539,7 @@ sections:
         url: "https://danielalmazan.com/salary-calculator-2026/"
 
 homepage:
-  featured: ["gota-a-gota", "los-ninios-pa-cuando", "usted-esta-aqui"]
+  featured: ["gota-a-gota", "turno-de-palabra", "los-ninios-pa-cuando"]
 topics:
   all: {en: "All", es: "Todo"}
   places: {en: "Places", es: "Lugares"}

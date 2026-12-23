@@ -1232,6 +1232,19 @@
       "published_at": "2026-12-18T10:15:53Z",
       "deployment_url": "https://github.com/danialmazan/los-ninios-pa-cuando/actions/runs/50273733070/job/155063705869",
       "date_basis": "successful GitHub Pages artifact deployment"
+    },
+    {
+      "id": "turno-de-palabra",
+      "repository": "danialmazan/turno-de-palabra",
+      "path": "",
+      "branch": "main",
+      "commit": "30f285881e7abab16a2d19a14f65fa58e5bb6b14",
+      "commit_url": "https://github.com/danialmazan/turno-de-palabra/commit/30f285881e7abab16a2d19a14f65fa58e5bb6b14",
+      "committed_at": "2026-12-23T12:03:33Z",
+      "message": "Turno de palabra: qu\u00e9 se dice y qu\u00e9 se vota en el Congreso",
+      "published_at": "2026-12-23T12:21:57Z",
+      "deployment_url": "https://github.com/danialmazan/turno-de-palabra/actions/runs/51330565953/job/158577606276",
+      "date_basis": "successful GitHub Pages artifact deployment"
     }
   ]
 }
