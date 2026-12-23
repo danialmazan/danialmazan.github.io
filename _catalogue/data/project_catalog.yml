@@ -298,6 +298,9 @@ sections:
         description:
           en: "Search any word said in Spain’s Congress and see which parties and deputies use it, when and in which sentence. With topics, votes, profiles of every deputy and how the chair keeps order. In Spanish."
           es: "Busca cualquier palabra dicha en el Congreso y descubre qué partidos y diputados la usan, cuándo y en qué frase. Con temas, votaciones, el perfil de cada diputado y cómo mantiene el orden la Presidencia."
+        newsletter:
+          en: "I've built a search engine for everything said in Spain's Congress. Type any word and you'll see which parties and deputies use it, when, and in which sentence. You can also look up how they vote and browse a profile of every deputy. It's in Spanish only, but it's a fun one to get lost in."
+          es: "He hecho un buscador de todo lo que se dice en el Congreso. Escribe cualquier palabra y verás qué partidos y diputados la usan, cuándo y en qué frase. También puedes consultar qué votan y ver el perfil de cada diputado. Empieza por una palabra que te importe y a ver quién la dice más."
         url: "https://danielalmazan.com/turno-de-palabra/"
       - id: por-decreto
         topics: ["elections"]
