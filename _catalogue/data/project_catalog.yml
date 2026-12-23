@@ -12,6 +12,7 @@ sections:
         format: {en: "Mobility map", es: "Mapa de movilidad"}
         summary: {en: "See how Spain moves, hour by hour.", es: "Mira cómo se mueve España, hora a hora."}
         last_published: "2026-11-10"
+        first_published: "2026-11-06"
         title: {en: "De aquí para allá", es: "De aquí para allá"}
         description:
           en: "Watch how Spain moves, hour by hour, in a living map of trips between municipalities built from the Ministry of Transport’s open mobility data."
@@ -24,6 +25,7 @@ sections:
         format: {en: "Density explorer", es: "Explorador de densidad"}
         summary: {en: "See how tightly packed Spain really is.", es: "Descubre cómo se reparte la densidad en España."}
         last_published: "2026-11-03"
+        first_published: "2026-11-01"
         title: {en: "Apretados", es: "Apretados"}
         description:
           en: "Explore how Spain’s population and land are distributed by census-section density, and compare places using official 2025 data."
@@ -36,6 +38,7 @@ sections:
         format: {en: "Road atlas", es: "Atlas de carreteras"}
         summary: {en: "Follow Spain’s roads and see where they converge.", es: "Sigue las carreteras de España y descubre dónde confluyen."}
         last_published: "2026-11-04"
+        first_published: "2026-11-04"
         title: {en: "Kilómetro Cero", es: "Kilómetro Cero"}
         description:
           en: "Explore the roads of mainland Spain. See how routes converge on cities, compare road basins, find meeting points and see what changes without motorways."
@@ -48,6 +51,7 @@ sections:
         format: {en: "Visual story", es: "Historia visual"}
         summary: {en: "Compare where people live in Madrid and London.", es: "Compara dónde vive la población de Madrid y Londres."}
         last_published: "2026-08-23"
+        first_published: "2026-08-16"
         title: {en: "Where density actually lives: Madrid vs London", es: "Dónde vive la densidad — Madrid vs Londres"}
         description:
           en: "A visual comparison of how land and residents are distributed by population density across Madrid and London."
@@ -59,6 +63,7 @@ sections:
         format: {en: "Visual story", es: "Historia visual"}
         summary: {en: "Compare how people are spread across 30 European countries.", es: "Compara cómo se distribuye la población en 30 países europeos."}
         last_published: "2026-09-06"
+        first_published: "2026-09-06"
         title: {en: "Empty country, dense country?", es: "¿País vacío, país denso?"}
         description:
           en: "A one-kilometre grid reveals how population density and concentration differ across 30 European countries."
@@ -70,6 +75,7 @@ sections:
         format: {en: "Rail access map", es: "Mapa de acceso al tren"}
         summary: {en: "See how far Madrid’s buildings are from rail.", es: "Mide la distancia al tren de los edificios de Madrid."}
         last_published: "2026-09-20"
+        first_published: "2026-09-20"
         title: {en: "How close does Madrid live to rail?", es: "¿A qué distancia vive Madrid del tren?"}
         description:
           en: "A building-level view of straight-line distance to Metro, Cercanías, Metro Ligero and Tranvía."
@@ -81,6 +87,7 @@ sections:
         format: {en: "Interactive analysis", es: "Análisis interactivo"}
         summary: {en: "Compare income and rail access across Madrid.", es: "Compara la renta y el acceso al tren en Madrid."}
         last_published: "2026-09-27"
+        first_published: "2026-09-27"
         title: {en: "Income and rail access in Madrid", es: "Renta y acceso al tren en Madrid"}
         description:
           en: "Compare census-section income with building-level access to Madrid's rail lines."
@@ -101,6 +108,7 @@ sections:
         format: {en: "City atlas", es: "Atlas urbano"}
         summary: {en: "Explore Madrid one census section at a time.", es: "Explora Madrid sección censal a sección censal."}
         last_published: "2026-10-26"
+        first_published: "2026-07-26"
         title: {en: "Madrid Interactive Atlas", es: "Atlas interactivo de Madrid"}
         description:
           en: "Explore population, buildings, elections, income and transport across Madrid, section by section."
@@ -111,6 +119,7 @@ sections:
         format: {en: "City atlas", es: "Atlas urbano"}
         summary: {en: "Explore London’s people, places and networks.", es: "Explora la población, el territorio y las redes de Londres."}
         last_published: "2026-09-05"
+        first_published: "2026-09-05"
         title: {en: "London Interactive Atlas", es: "Atlas interactivo de Londres"}
         description:
           en: "Explore population, buildings, elections, income and transport across London, area by area."
@@ -121,6 +130,7 @@ sections:
         format: {en: "Data explorer", es: "Explorador de datos"}
         summary: {en: "See how work and living conditions have changed in Spain.", es: "Descubre cómo han cambiado el trabajo y las condiciones de vida en España."}
         last_published: "2026-10-31"
+        first_published: "2026-10-31"
         title: {en: "Spain, since 2018", es: "España, desde 2018"}
         description:
           en: "Explore changes in employment, income, education and living conditions since 2018, by nationality or birthplace."
@@ -133,6 +143,7 @@ sections:
         format: {en: "Population explorer", es: "Explorador de población"}
         summary: {en: "Compare population pyramids across Spain.", es: "Compara pirámides de población de toda España."}
         last_published: "2026-11-03"
+        first_published: "2026-11-01"
         title: {en: "Así Somos", es: "Así Somos"}
         description:
           en: "Explore and compare population by age, sex, nationality and birthplace across every municipality, province and region in Spain."
@@ -145,6 +156,7 @@ sections:
         format: {en: "Employment explorer", es: "Explorador de empleo"}
         summary: {en: "Explore what people in Spain do for work.", es: "Explora en qué trabaja la población de España."}
         last_published: "2026-11-03"
+        first_published: "2026-11-02"
         title: {en: "Ocupados", es: "Ocupados"}
         description:
           en: "Explore what people in Spain do for work and how employment has changed in recent years."
@@ -157,6 +169,7 @@ sections:
         format: {en: "Address explorer", es: "Explorador por dirección"}
         summary: {en: "See how your neighbourhood compares with the rest of Spain.", es: "Compara tu barrio con el resto de España."}
         last_published: "2026-11-04"
+        first_published: "2026-11-04"
         title: {en: "Tu rincón", es: "Tu rincón"}
         description:
           en: "Search for an address and compare population, income, education and employment across census sections in Spain."
@@ -169,6 +182,7 @@ sections:
         format: {en: "Names explorer", es: "Explorador de nombres"}
         summary: {en: "Find out how many people share your name.", es: "Descubre cuánta gente se llama como tú."}
         last_published: "2026-11-09"
+        first_published: "2026-11-07"
         title: {en: "Di mi nombre", es: "Di mi nombre"}
         description:
           en: "Search any first name or surname in Spain: how many people have it, where they live, how it has changed over generations, and which surnames define each province."
@@ -181,6 +195,7 @@ sections:
         format: {en: "Data story", es: "Historia con datos"}
         summary: {en: "Find out whether women have children later, have fewer or have none.", es: "Descubre si las mujeres tienen los hijos más tarde, tienen menos o no tienen ninguno."}
         last_published: "2026-12-18"
+        first_published: "2026-12-18"
         title: {en: "¿Y los niños pa’ cuándo?", es: "¿Y los niños pa’ cuándo?"}
         description:
           en: "Fertility in Spain since 1922, chart by chart: at what age women have children, how many they have and want, and how it varies by education, country of birth and region, with official INE data."
@@ -193,6 +208,7 @@ sections:
         format: {en: "Data story", es: "Historia con datos"}
         summary: {en: "See where workplace risk is, and how it has changed.", es: "Descubre dónde está el riesgo laboral y cómo ha cambiado."}
         last_published: "2026-11-10"
+        first_published: "2026-11-10"
         title: {en: "Riesgo Laboral", es: "Riesgo Laboral"}
         description:
           en: "Workplace accidents in Spain: how risk has changed since 2006, which jobs and places are most dangerous, what happens in an accident and how Spain compares with Europe, with official Ministry of Labour and Eurostat data."
@@ -205,6 +221,7 @@ sections:
         format: {en: "Interactive tool", es: "Herramienta interactiva"}
         summary: {en: "Find out how many people in Spain share your profile.", es: "Descubre cuántas personas en España comparten tu perfil."}
         last_published: "2026-09-07"
+        first_published: "2026-09-07"
         title: {en: "Where do you fit in Spain?", es: "¿Dónde encajas en España?"}
         description:
           en: "Compare your age, work, education, household and income with Spain, and estimate how many adults share a similar profile."
@@ -224,6 +241,7 @@ sections:
         format: {en: "Ridership dashboard", es: "Panel de demanda"}
         summary: {en: "Explore when and where people ride Metro de Madrid.", es: "Explora cuándo y dónde se usa Metro de Madrid."}
         last_published: "2026-11-27"
+        first_published: "2026-03-02"
         title: {en: "Metro de Madrid - Demand dashboard", es: "Metro de Madrid — Panel de demanda"}
         description:
           en: "Interactive dashboard exploring network and station demand, daily patterns, recovery and the impact of service disruptions using official Metro de Madrid data."
@@ -235,6 +253,7 @@ sections:
         format: {en: "Interactive dashboard", es: "Panel interactivo"}
         summary: {en: "See London’s hire-bike journeys across a typical day.", es: "Explora el uso diario de la bicicleta pública en Londres."}
         last_published: "2026-09-03"
+        first_published: "2026-08-27"
         title: {en: "London Cycle Pulse", es: "London Cycle Pulse"}
         description:
           en: "Interactive maps and charts exploring typical Santander Cycles docking and undocking patterns across London."
@@ -245,6 +264,7 @@ sections:
         format: {en: "Network map", es: "Mapa de red"}
         summary: {en: "Browse Madrid’s public transport network.", es: "Recorre la red de transporte público de Madrid."}
         last_published: "2026-08-28"
+        first_published: "2019-04-07"
         title: {en: "Madrid. Public transport network", es: "Red de transporte público de Madrid"}
         description:
           en: "Interactive map of Madrid’s public transport network, covering Metro, Cercanías (commuter rail), Metro Ligero (light rail), EMT buses and BiciMAD stations."
@@ -255,6 +275,7 @@ sections:
         format: {en: "Global index", es: "Índice global"}
         summary: {en: "Rank airports by their distance to a city landmark.", es: "Ordena aeropuertos por su distancia a un monumento urbano."}
         last_published: "2026-09-17"
+        first_published: "2026-09-15"
         title: {en: "Airport to Tower Distance Global Index", es: "Distancia de Aeropuerto a Torre - Índice Global"}
         description:
           en: "Ranking airports by their straight-line distance to a city's tallest or most iconic tower."
@@ -272,6 +293,7 @@ sections:
         format: {en: "Data explorer", es: "Explorador de datos"}
         summary: {en: "Who talks about what in Spain’s Congress, and how they vote.", es: "Quién habla de qué en el Congreso, y qué vota."}
         last_published: "2026-12-23"
+        first_published: "2026-12-23"
         title: {en: "Turno de palabra", es: "Turno de palabra"}
         description:
           en: "Search any word said in Spain’s Congress and see which parties and deputies use it, when and in which sentence. With topics, votes, profiles of every deputy and how the chair keeps order. In Spanish."
@@ -282,6 +304,7 @@ sections:
         format: {en: "Data explorer", es: "Explorador de datos"}
         summary: {en: "How often each government has ruled by decree-law since 1978.", es: "Cuánto ha gobernado por decreto-ley cada Gobierno desde 1978."}
         last_published: "2026-11-25"
+        first_published: "2026-11-25"
         title: {en: "Por decreto", es: "Por decreto"}
         description:
           en: "Every royal decree-law approved in Spain since 1978: pace, governments and prime ministers, elections, what Congress did next and the weight of decree-laws among laws. Updated weekly from the BOE and Congress."
@@ -294,6 +317,7 @@ sections:
         format: {en: "Election simulator", es: "Simulador electoral"}
         summary: {en: "Adjust polls and model seats in Spain’s Congress.", es: "Ajusta las encuestas y simula escaños en el Congreso."}
         last_published: "2026-11-23"
+        first_published: "2026-10-19"
         title: {en: "Debí sacar más votos", es: "Debí sacar más votos"}
         description:
           en: "Explore polls and model votes, seats, joint lists and withdrawals for Spain’s Congress. In Spanish."
@@ -306,6 +330,7 @@ sections:
           en: "Explore how Madrid voted in the 2023 and 2026 general elections."
           es: "Explora cómo votó Madrid en las generales de 2023 y 2026."
         last_published: "2026-12-01"
+        first_published: "2026-11-30"
         title: {en: "Madrid, ballot to ballot", es: "Madrid, de urna a urna"}
         description:
           en: "Interactive maps of turnout and voting shifts in Madrid between the 2023 and 2026 general elections, census section by census section."
@@ -318,6 +343,7 @@ sections:
         format: {en: "Election maps", es: "Mapas electorales"}
         summary: {en: "Compare Madrid’s three elections in 2023.", es: "Compara las tres elecciones de Madrid de 2023."}
         last_published: "2026-08-30"
+        first_published: "2026-08-29"
         title: {en: "Madrid elections 2023: three ballots, one city", es: "Tres urnas, una ciudad"}
         description:
           en: "Interactive maps and charts comparing Madrid’s 2023 local, regional and national elections, section by census section."
@@ -329,6 +355,7 @@ sections:
         format: {en: "Election cartogram", es: "Cartograma electoral"}
         summary: {en: "Explore Spain’s election results one seat at a time.", es: "Explora los resultados de España escaño a escaño."}
         last_published: "2026-09-04"
+        first_published: "2026-08-30"
         title: {en: "Spain general elections: hex cartogram", es: "España, escaño a escaño"}
         description:
           en: "Interactive hex cartogram exploring party results and seats by province across Spain’s 2023 and 2019 general elections."
@@ -349,6 +376,7 @@ sections:
         format: {en: "Football trivia", es: "Trivial de fútbol"}
         summary: {en: "Guess the player or complete the lineup.", es: "Adivina el jugador o completa la alineación."}
         last_published: "2026-12-03"
+        first_published: "2026-07-27"
         title: {en: "Leo Guessi", es: "Leo Guessi"}
         description:
           en: "Player of the Day, Lineup of the Day, and other games. Can you guess it?"
@@ -359,6 +387,7 @@ sections:
         format: {en: "Geography game", es: "Juego de geografía"}
         summary: {en: "Recognise the silhouette, then place it on the map.", es: "Reconoce la silueta y sitúala en el mapa."}
         last_published: "2026-12-04"
+        first_published: "2026-10-14"
         title: {en: "The Mapfather", es: "The Mapfather"}
         description:
           en: "Guess the country from its silhouette, then place it on a map. A new challenge every day."
@@ -369,6 +398,7 @@ sections:
         format: {en: "Trade puzzle", es: "Juego de comercio"}
         summary: {en: "Guess the country from its trade.", es: "Adivina el país a partir de su comercio."}
         last_published: "2026-11-24"
+        first_published: "2026-10-16"
         title: {en: "Guessports", es: "Guessports"}
         description:
           en: "Guess the country from its exports, imports or export destinations. Daily puzzles and 10-country rounds."
@@ -380,6 +410,7 @@ sections:
         format: {en: "Flag puzzles", es: "Juegos de banderas"}
         summary: {en: "Four ways to test how well you know your flags.", es: "Pon a prueba cuánto sabes de banderas con cuatro juegos."}
         last_published: "2026-12-03"
+        first_published: "2026-10-23"
         title: {en: "Flag Bag", es: "Flag Bag"}
         description:
           en: "Four flag guessing games. Identify flags, compare colours, zoom in or pick the right flag. Daily challenges and 10-round games."
@@ -399,6 +430,7 @@ sections:
         format: {en: "Interactive 3D map", es: "Mapa 3D interactivo"}
         summary: {en: "Let a raindrop fall on real terrain and follow it to the sea.", es: "Deja caer una gota de lluvia sobre el relieve real y síguela hasta el mar."}
         last_published: "2026-12-21"
+        first_published: "2026-12-21"
         title: {en: "Every Drop", es: "Gota a gota"}
         description:
           en: "If a drop of rain falls anywhere on Earth, where does it go? Follow it downhill over real terrain, from stream to river to the sea, in the Alps, the Andes, the Grand Canyon, the Okavango and on the whole planet."
@@ -411,6 +443,7 @@ sections:
         format: {en: "The Solar System in 3D", es: "El sistema solar en 3D"}
         summary: {en: "Explore 35 worlds, compare their sizes and follow their orbits.", es: "Explora 35 mundos, compara sus tamaños y sigue sus órbitas."}
         last_published: "2026-12-14"
+        first_published: "2026-12-14"
         title: {en: "You Are Here", es: "Usted está aquí"}
         description:
           en: "Explore the Solar System in 3D, compare 35 worlds to scale and follow their orbits."
@@ -423,6 +456,7 @@ sections:
         format: {en: "3D portrait", es: "Retrato en 3D"}
         summary: {en: "Spread Rufillo’s wings and explore a budgerigar in 3D.", es: "Despliega las alas de Rufillo y explora al periquito en 3D."}
         last_published: "2026-12-13"
+        first_published: "2026-12-13"
         title: {en: "Rufillo", es: "Rufillo"}
         description:
           en: "Rotate a pearl-grey budgerigar, change his plumage and explore nine features from crown to claws."
@@ -437,6 +471,7 @@ sections:
           en: "Find your street in four centuries of Madrid maps and send a postcard through time."
           es: "Busca tu calle en cuatro siglos de mapas de Madrid y envía una postal del tiempo."
         last_published: "2026-12-13"
+        first_published: "2026-12-13"
         title: {en: "Watching time go by", es: "Viendo pasar el tiempo"}
         description:
           en: "Follow Madrid from 1622 to today in seven stops, compare aerial photographs and watch the city change in a one-minute film."
@@ -449,6 +484,7 @@ sections:
         format: {en: "Interactive atlas", es: "Atlas interactivo"}
         summary: {en: "Where Madrid’s residents were born and how the city has changed, section by section.", es: "Dónde nacieron los madrileños y cómo ha cambiado la ciudad, sección a sección."}
         last_published: "2026-12-12"
+        first_published: "2026-12-12"
         title: {en: "Gato se hace", es: "Gato se hace"}
         description:
           en: "Explore birthplace and nationality across Madrid’s census sections from 2007 to 2026."
@@ -461,6 +497,7 @@ sections:
         format: {en: "Interactive explainer", es: "Especial interactivo"}
         summary: {en: "Why the same coat isn’t enough at the bus stop but is too much on the train.", es: "Por qué el mismo abrigo se queda corto en la parada y te sobra en el metro."}
         last_published: "2026-12-05"
+        first_published: "2026-12-05"
         title: {en: "Vaya tela", es: "Vaya tela"}
         description:
           en: "An interactive explainer on the physics of what you wear: how your body makes and loses heat, why still air is what keeps you warm, and what wind, standing still, humidity and sun do to it."
@@ -473,6 +510,7 @@ sections:
         format: {en: "Data explorer", es: "Explorador de datos"}
         summary: {en: "Compare pensions with wages and see how Spain pays for them.", es: "Compara pensiones y salarios y descubre cómo se financian las pensiones en España."}
         last_published: "2026-12-05"
+        first_published: "2026-12-05"
         title: {en: "Pensions", es: "Pensiones"}
         description:
           en: "Explore the Spanish public pension system, from the amounts people receive to the evolution of spending and how pensions are financed."
@@ -485,6 +523,7 @@ sections:
         format: {en: "Data explorer", es: "Explorador de datos"}
         summary: {en: "What Spain’s public administrations spend, on what, compared with Europe.", es: "Cuánto gastan las Administraciones Públicas en España, en qué y cómo se compara con Europa."}
         last_published: "2026-11-30"
+        first_published: "2026-11-30"
         title: {en: "A todo gasto", es: "A todo gasto"}
         description:
           en: "Spain’s general government spending by function (COFOG) since 1995: where each euro goes, how it has changed in real terms and as a share of GDP, and how it compares with the rest of Europe. Data from IGAE and Eurostat."
@@ -497,6 +536,7 @@ sections:
         format: {en: "Interactive documentary", es: "Documental interactivo"}
         summary: {en: "From a single transistor to chips with tens of billions.", es: "De un solo transistor a chips con decenas de miles de millones."}
         last_published: "2026-11-13"
+        first_published: "2026-11-13"
         title: {en: "Chip Happens", es: "Chip Happens"}
         description:
           en: "An interactive documentary about transistors and chips: how they work, how small they have become, why they stopped getting faster, what they cost, where they are made and how AI is changing them."
@@ -509,6 +549,7 @@ sections:
         format: {en: "Temperature atlas", es: "Atlas de temperaturas"}
         summary: {en: "Explore Spain’s changing temperatures, station by station.", es: "Explora cómo cambia la temperatura en España, estación por estación."}
         last_published: "2026-11-08"
+        first_published: "2026-11-07"
         title: {en: "Bochorno histórico", es: "Bochorno histórico"}
         description:
           en: "Explore AEMET temperature observations from 1961 to 2025 across 96 stations, with annual trends, monthly stripes, daily records and anomaly distributions."
@@ -521,6 +562,7 @@ sections:
         format: {en: "Energy explorer", es: "Explorador energético"}
         summary: {en: "See how Spain generates its electricity.", es: "Descubre cómo se genera la electricidad en España."}
         last_published: "2026-11-09"
+        first_published: "2026-09-09"
         title: {en: "E-Spain", es: "E-Spain"}
         description:
           en: "An analysis of the technologies and patterns of electricity generation in Spain"
@@ -532,6 +574,7 @@ sections:
         format: {en: "Calculator", es: "Calculadora"}
         summary: {en: "Estimate take-home pay and labour costs in Madrid.", es: "Calcula el salario neto y el coste laboral en Madrid."}
         last_published: "2026-11-25"
+        first_published: "2026-07-17"
         title: {en: "Calculadora Salario 2026", es: "Calculadora Salario 2026"}
         description:
           en: "Net salary and labour-cost calculator for Madrid in 2026."

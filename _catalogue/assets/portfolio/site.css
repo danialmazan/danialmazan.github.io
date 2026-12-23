@@ -157,7 +157,7 @@ nav,.preferences,.languages {
   align-items:center
 }
 nav {
-  gap:21px;
+  gap:9px;
   font-size:.84rem;
   font-weight:650
 }
@@ -1210,6 +1210,31 @@ html {
     min-width: 32px;
   }
 }
+/* Two section links on phones: the words stay; the decorative arrows go first,
+   then the name takes two lines. */
+@media (max-width: 560px) {
+  nav {
+    gap: 4px;
+  }
+  .nav-games > span[aria-hidden] {
+    display: none;
+  }
+}
+@media (max-width: 520px) {
+  .brand-name {
+    width: min-content;
+    white-space: normal;
+    line-height: 1.02;
+  }
+}
+@media (max-width: 430px) {
+  nav {
+    font-size: .76rem;
+  }
+  .nav-games {
+    padding: 0 6px;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .support-button,
   .support-button *,
@@ -1221,18 +1246,19 @@ html {
     transform: none;
   }
 }
-/* Smallest phones (≤359 px): tighter spacing so the wordmark and all controls still fit. */
-@media (max-width: 359px) {
-  .header-inner {
+/* Small phones (≤374 px): tighter spacing so the name and all controls still fit. */
+@media (max-width: 374px) {
+  .header-inner,
+  .preferences,
+  nav {
     gap: 3px;
+  }
+  nav {
+    font-size: .74rem;
   }
   .identity .brand {
     gap: 3px;
   }
-  .preferences {
-    gap: 3px;
-  }
-  /* The word label stays; only the decorative arrow goes. */
   .nav-games {
     padding: 0 4px;
   }
@@ -1240,11 +1266,21 @@ html {
     width: 30px;
     min-width: 30px;
   }
-  .nav-games > span[aria-hidden] {
-    display: none;
-  }
   .languages button {
     min-width: 24px;
+  }
+}
+@media (max-width: 349px) {
+  nav {
+    font-size: .68rem;
+  }
+  .nav-games {
+    padding: 0 3px;
+  }
+}
+@media (max-width: 339px) {
+  .brand-mark {
+    display: none;
   }
 }
 

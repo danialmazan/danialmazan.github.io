@@ -14,6 +14,8 @@ OUTPUT = ROOT / "html"
 ASSET_OUTPUT = OUTPUT / "assets" / "portfolio"
 # Ko-fi support link used by the header and footer SupportButton. Update it here only.
 KOFI_URL = "https://ko-fi.com/danialmazan"
+# Newsletter sign-up pages, linked from the header and footer in the page language.
+NEWSLETTER_URLS = ("/newsletter/en/", "/newsletter/")
 CATALOG = json.loads(subprocess.check_output(
     ["Rscript", str(ROOT / "scripts" / "export_catalogue.R")], text=True
 ))
@@ -28,8 +30,9 @@ GAME_ORDER = [
 ]
 FEATURED = CATALOG["homepage"]["featured"]
 TOPICS = CATALOG["topics"]
+# Newest first by original publication, so updating a project never moves its card.
 ORDERED = sorted(PROJECTS.values(), key=lambda p: (
-    -date.fromisoformat(p["last_published"]).toordinal(), p["title"]["en"].casefold()
+    -date.fromisoformat(p["first_published"]).toordinal(), p["title"]["en"].casefold()
 ))
 assert len(FEATURED) == len(set(FEATURED)) == 3
 assert all("games" not in PROJECTS[pid]["topics"] for pid in FEATURED)
@@ -168,12 +171,20 @@ def support_button():
         + COFFEE_ICON + text(en, es, extra='class="support-text"') + '</a>'
     )
 
+def newsletter_link(content, css_class=""):
+    """Link to the sign-up page; site.js swaps the address with the language buttons."""
+    class_attribute = f'class="{css_class}" ' if css_class else ""
+    return f'<a {class_attribute}href="{NEWSLETTER_URLS[0]}" {attributes("link", *NEWSLETTER_URLS)}>{content}</a>'
+
 def header(games):
     destination = "/" if games else "/games/"
     label = ("Projects", "Proyectos") if games else ("Games", "Juegos")
+    newsletter = newsletter_link(
+        '<span class="nav-label">Newsletter</span> <span aria-hidden="true">↗</span>', "nav-games"
+    )
     return f'''<header class="site-header"><div class="shell header-inner">
-<a class="brand" href="/" data-local-link><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6 6h9v20H6zM17 6a9 9 0 0 1 9 9h-9z"/><path fill="currentColor" fill-opacity=".42" d="M17 17h9a9 9 0 0 1-9 9z"/></svg>Daniel Almazán</a>
-<nav aria-label="Sections" {attributes("label", "Sections", "Secciones")}><a class="nav-games" href="{destination}" data-local-link>{text(*label, extra='class="nav-label"')} <span aria-hidden="true">↗</span></a></nav>
+<a class="brand" href="/" data-local-link><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6 6h9v20H6zM17 6a9 9 0 0 1 9 9h-9z"/><path fill="currentColor" fill-opacity=".42" d="M17 17h9a9 9 0 0 1-9 9z"/></svg><span class="brand-name">Daniel Almazán</span></a>
+<nav aria-label="Sections" {attributes("label", "Sections", "Secciones")}><a class="nav-games" href="{destination}" data-local-link>{text(*label, extra='class="nav-label"')} <span aria-hidden="true">↗</span></a>{newsletter}</nav>
 <div class="preferences"><div class="languages" role="group" aria-label="Language / Idioma"><button type="button" data-language="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-language="es" aria-label="Español" aria-pressed="false">ES</button></div>
 <button type="button" class="theme-button" aria-pressed="false" aria-label="Dark mode" {attributes("label", "Dark mode", "Modo oscuro")}><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M21 13.5A9.2 9.2 0 0 1 10.5 3 9.1 9.1 0 1 0 21 13.5Z"/></svg></button></div>
 </div></header>'''
@@ -235,7 +246,7 @@ def page(games):
 </head><body class="editorial identity identity-cobalt{' games-page' if games else ''}">
 <a class="skip" href="#main">{text("Skip to content", "Saltar al contenido")}</a>
 {header(games)}<main id="main" class="shell">{content}</main>
-<footer class="site-footer shell"><span>Daniel Almazán</span><div class="footer-links"><span><a href="https://twitter.com/danialmazan_">X / Twitter</a><span aria-hidden="true"> · </span><a href="https://uk.linkedin.com/in/danielalmazan">LinkedIn</a></span>{support_button()}</div></footer>
+<footer class="site-footer shell"><span>Daniel Almazán</span><div class="footer-links"><span><a href="https://twitter.com/danialmazan_">X / Twitter</a><span aria-hidden="true"> · </span><a href="https://uk.linkedin.com/in/danielalmazan">LinkedIn</a><span aria-hidden="true"> · </span>{newsletter_link("Newsletter")}</span>{support_button()}</div></footer>
 {floating_support()}
 {SNIPPET}
 </body></html>'''

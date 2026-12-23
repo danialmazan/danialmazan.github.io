@@ -3,7 +3,7 @@ project_catalog_required_section_fields <- c(
 )
 
 project_catalog_required_project_fields <- c(
-  "id", "title", "description", "url", "last_published"
+  "id", "title", "description", "url", "last_published", "first_published"
 )
 
 project_catalog_known_sections <- c(
@@ -130,6 +130,12 @@ validate_project_catalog <- function(catalog) {
           !identical(format(publication_date, "%Y-%m-%d"), project$last_published) ||
           publication_date > Sys.Date()) {
         catalog_error("%s field 'last_published' must be a verified, non-future YYYY-MM-DD page upload/update date.", project_label)
+      }
+      first_date <- suppressWarnings(as.Date(project$first_published, format = "%Y-%m-%d"))
+      if (!is_nonempty_string(project$first_published) || is.na(first_date) ||
+          !identical(format(first_date, "%Y-%m-%d"), project$first_published) ||
+          first_date > publication_date) {
+        catalog_error("%s field 'first_published' must be the original YYYY-MM-DD publication date, not later than 'last_published'.", project_label)
       }
       for (field in intersect(c("url_en", "url_es"), names(project))) {
         assert_catalog_url(project[[field]], project_label, field)
