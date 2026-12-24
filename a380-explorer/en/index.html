@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex" />
+    <meta name="referrer" content="no-referrer" />
+    <base href="/a380-explorer/" />
+    <title>Private · Privado</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        display: grid;
+        place-items: center;
+        min-height: 100svh;
+        background: #edf2f7;
+        color: #132b46;
+        font: 16px system-ui;
+      }
+      form {
+        width: min(90vw, 370px);
+        padding: 32px;
+        border-radius: 20px;
+        background: white;
+        box-shadow: 0 12px 50px #19314b10;
+      }
+      h1 {
+        font-size: 24px;
+        letter-spacing: -0.03em;
+        margin: 16px 0 24px;
+      }
+      label {
+        font-size: 14px;
+      }
+      input,
+      button {
+        width: 100%;
+        padding: 13px;
+        border-radius: 9px;
+        font: inherit;
+        border: 1px solid #aebaca;
+        margin-top: 8px;
+      }
+      button {
+        color: white;
+        background: #14385c;
+        border: none;
+        margin-top: 16px;
+        cursor: pointer;
+      }
+      button:disabled {
+        opacity: 0.65;
+      }
+      output {
+        display: block;
+        color: #9e342b;
+        font-size: 14px;
+        margin-top: 10px;
+      }
+      :lang(es) > [lang='en'],
+      :lang(en) > [lang='es'] {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <form method="post">
+      <svg
+        width="26"
+        height="26"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+      >
+        <rect x="4" y="10" width="16" height="12" rx="3" />
+        <path d="M7 10V7a5 5 0 0 1 10 0v3M12 14v4" />
+      </svg>
+      <h1><span lang="es">Acceso privado</span><span lang="en">Private preview</span></h1>
+      <label
+        ><span lang="es">Contraseña</span><span lang="en">Password</span
+        ><input type="password" autocomplete="current-password" required
+      /></label>
+      <button><span lang="es">Entrar</span><span lang="en">Unlock</span></button>
+      <output role="alert"></output>
+    </form>
+    <script type="module">
+      const form = document.querySelector('form'),
+        input = form.querySelector('input'),
+        button = form.querySelector('button')
+      const text = new TextDecoder(),
+        lang = document.documentElement.lang
+      let bytes
+      form.onsubmit = async (e) => {
+        e.preventDefault()
+        if (button.disabled) return
+        button.disabled = true
+        form.querySelector('output').textContent = ''
+        try {
+          const material = await crypto.subtle.importKey(
+            'raw',
+            new TextEncoder().encode(input.value.trim()),
+            'PBKDF2',
+            false,
+            ['deriveKey'],
+          )
+          input.value = ''
+          if (!bytes) {
+            const response = await fetch('59f503603709dedab90cb287.bin')
+            if (!response.ok) throw Error()
+            bytes = new Uint8Array(await response.arrayBuffer())
+          }
+          const key = await crypto.subtle.deriveKey(
+            { name: 'PBKDF2', hash: 'SHA-256', iterations: 600000, salt: bytes.slice(0, 16) },
+            material,
+            { name: 'AES-GCM', length: 256 },
+            false,
+            ['decrypt'],
+          )
+          const data = new Uint8Array(
+            await crypto.subtle.decrypt(
+              { name: 'AES-GCM', iv: bytes.slice(16, 28) },
+              key,
+              bytes.subarray(28),
+            ),
+          )
+          bytes = null
+          let pos = data.indexOf(10)
+          const manifest = JSON.parse(text.decode(data.subarray(0, pos++)))
+          const urls = (window.previewAssets = Object.create(null))
+          let html, css, js
+          for (const [path, type, length] of manifest) {
+            const file = data.subarray(pos, pos + length)
+            pos += length
+            if (path === (lang === 'en' ? 'en/' : '') + 'index.html') html = text.decode(file)
+            if (type === 'text/css') css = text.decode(file)
+            urls[path] = URL.createObjectURL(new Blob([file], { type }))
+            if (type === 'text/javascript') js = urls[path]
+          }
+          css = css.replace(
+            /url\(([^)]+)\)/g,
+            (_, src) => 'url(' + urls[new URL(src, 'https://local/assets/').pathname.slice(1)] + ')',
+          )
+          const doc = new DOMParser().parseFromString(html, 'text/html')
+          document.documentElement.dataset.edition = lang
+          document.title = doc.title
+          document.querySelector('style').textContent = css
+          for (const link of doc.querySelectorAll('link[rel=icon],link[rel=apple-touch-icon]')) {
+            link.href = urls[link.getAttribute('href').slice(2)]
+            document.head.append(link)
+          }
+          for (const img of doc.images) img.src = urls[img.getAttribute('src').slice(2)]
+          document.body.replaceWith(doc.body)
+          await import(js)
+        } catch (err) {
+          if (!form.isConnected) throw err
+          form.querySelector('output').textContent =
+            lang === 'es'
+              ? 'No se pudo abrir. Comprueba la contraseña y vuelve a intentarlo.'
+              : 'Could not unlock. Check your password and try again.'
+          button.disabled = false
+          input.focus()
+        }
+      }
+    </script>
+  </body>
+</html>
