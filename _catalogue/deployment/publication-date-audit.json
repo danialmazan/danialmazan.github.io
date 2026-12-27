@@ -1275,6 +1275,26 @@
       "published_at": "2026-12-27T10:38:02Z",
       "deployment_url": "https://github.com/danialmazan/danialmazan.github.io/actions/runs/52095819652/job/161085511353",
       "date_basis": "successful Pages deployment of the latest changed published files"
+    },
+    {
+      "id": "calor-de-la-nada",
+      "repository": "danialmazan/danialmazan.github.io",
+      "path": "calor-de-la-nada",
+      "branch": "master",
+      "commit": "45bad3a5f2fdd5ff0aebf8f676e005db4a906ba8",
+      "commit_url": "https://github.com/danialmazan/danialmazan.github.io/commit/45bad3a5f2fdd5ff0aebf8f676e005db4a906ba8",
+      "committed_at": "2026-12-27T16:54:29Z",
+      "message": "Size mobile cards to the longest explanation, link the project title and group the language links",
+      "published_files_changed": [
+        "calor-de-la-nada/assets/index--G8UmUN4.css",
+        "calor-de-la-nada/assets/index-wUS75Cq2.js",
+        "calor-de-la-nada/assets/poster-AuQ6hxL-.js",
+        "calor-de-la-nada/en/index.html",
+        "calor-de-la-nada/index.html"
+      ],
+      "published_at": "2026-12-27T16:56:38Z",
+      "deployment_url": "https://github.com/danialmazan/danialmazan.github.io/actions/runs/52140920826/job/161229872595",
+      "date_basis": "successful Pages deployment of the latest changed published files"
     }
   ]
 }

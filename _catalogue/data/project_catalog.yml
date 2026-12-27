@@ -428,6 +428,24 @@ sections:
       en: "Other projects and practical interactive tools"
       es: "Otros proyectos y herramientas interactivas prácticas"
     projects:
+      - id: calor-de-la-nada
+        first_published: "2026-12-27"
+        last_published: "2026-12-27"
+        topics: ["technology"]
+        format: {en: "Interactive heat pump in 3D", es: "Bomba de calor en 3D"}
+        title: {en: "Heat from thin air", es: "Calor de la nada"}
+        summary:
+          en: "How can air at −7 °C heat your home?"
+          es: "¿Cómo puede calentar tu casa el aire de la calle a −7 °C?"
+        description:
+          en: "Open a heat pump in 3D, follow the refrigerant and see how much electricity it takes to heat or cool your home."
+          es: "Abre una bomba de calor en 3D, sigue el recorrido del refrigerante y prueba cuánta electricidad hace falta para calentar o enfriar tu casa."
+        url: "https://danielalmazan.com/calor-de-la-nada/"
+        url_en: "https://danielalmazan.com/calor-de-la-nada/en/"
+        url_es: "https://danielalmazan.com/calor-de-la-nada/"
+        newsletter:
+          en: "How can outdoor air at −7 °C heat your home? I built a 3D heat pump so you can open it up, follow the refrigerant and see how raising the water temperature changes electricity use."
+          es: "¿Cómo puede calentar tu casa el aire de la calle a −7 °C? He hecho una bomba de calor en 3D para que puedas abrirla, seguir el refrigerante y probar cuánto cambia el consumo al subir la temperatura del agua."
       - id: a-todo-vapor
         first_published: "2026-12-27"
         last_published: "2026-12-27"
@@ -603,7 +621,7 @@ sections:
         url: "https://danielalmazan.com/salary-calculator-2026/"
 
 homepage:
-  featured: ["a-todo-vapor", "gota-a-gota", "turno-de-palabra"]
+  featured: ["a-todo-vapor", "calor-de-la-nada", "gota-a-gota"]
 topics:
   all: {en: "All", es: "Todo"}
   places: {en: "Places", es: "Lugares"}
