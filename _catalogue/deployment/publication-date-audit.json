@@ -1245,6 +1245,36 @@
       "published_at": "2026-12-23T12:21:57Z",
       "deployment_url": "https://github.com/danialmazan/turno-de-palabra/actions/runs/51330565953/job/158577606276",
       "date_basis": "successful GitHub Pages artifact deployment"
+    },
+    {
+      "id": "a-todo-vapor",
+      "repository": "danialmazan/danialmazan.github.io",
+      "path": "a-todo-vapor",
+      "branch": "master",
+      "commit": "42b9a0b12bc994c327ffb915f498dfb79a829310",
+      "commit_url": "https://github.com/danialmazan/danialmazan.github.io/commit/42b9a0b12bc994c327ffb915f498dfb79a829310",
+      "committed_at": "2026-12-27T10:35:35Z",
+      "message": "Publish A todo vapor and Full Steam Ahead with independent 3D viewer and Ko-fi",
+      "published_files_changed": [
+        "a-todo-vapor/assets/ibm-plex-mono-latin-400-normal-B6RhGwqP.woff2",
+        "a-todo-vapor/assets/index-Dk2hnhMo.js",
+        "a-todo-vapor/assets/index-GS_AmAkk.css",
+        "a-todo-vapor/assets/instrument-sans-latin-wght-normal-BbzFLZTg.woff2",
+        "a-todo-vapor/assets/libre-caslon-text-latin-400-italic-snTzlHlN.woff2",
+        "a-todo-vapor/assets/libre-caslon-text-latin-400-normal-CfldDPV-.woff2",
+        "a-todo-vapor/author-mark.svg",
+        "a-todo-vapor/confederacion.glb",
+        "a-todo-vapor/cover-en.jpg",
+        "a-todo-vapor/cover-es.jpg",
+        "a-todo-vapor/en/index.html",
+        "a-todo-vapor/index.html",
+        "a-todo-vapor/wheel-180.png",
+        "a-todo-vapor/wheel-32.png",
+        "a-todo-vapor/wheel.svg"
+      ],
+      "published_at": "2026-12-27T10:38:02Z",
+      "deployment_url": "https://github.com/danialmazan/danialmazan.github.io/actions/runs/52095819652/job/161085511353",
+      "date_basis": "successful Pages deployment of the latest changed published files"
     }
   ]
 }

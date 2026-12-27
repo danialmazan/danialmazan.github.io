@@ -428,6 +428,24 @@ sections:
       en: "Other projects and practical interactive tools"
       es: "Otros proyectos y herramientas interactivas prácticas"
     projects:
+      - id: a-todo-vapor
+        first_published: "2026-12-27"
+        last_published: "2026-12-27"
+        topics: ["technology"]
+        format: {en: "Interactive locomotive in 3D", es: "Locomotora interactiva en 3D"}
+        title: {en: "Full Steam Ahead", es: "A todo vapor"}
+        summary:
+          en: "Follow the steam from the boiler to the wheels of a 1956 locomotive."
+          es: "Sigue el vapor desde la caldera hasta las ruedas de una locomotora de 1956."
+        description:
+          en: "Explore the Confederación in 3D. Step into the cab, open the boiler and slow the motion down to see how the rods turn the wheels."
+          es: "Explora la Confederación en 3D. Entra en la cabina, abre la caldera y observa a cámara lenta cómo las bielas hacen girar las ruedas."
+        url: "https://danielalmazan.com/a-todo-vapor/"
+        url_en: "https://danielalmazan.com/a-todo-vapor/en/"
+        url_es: "https://danielalmazan.com/a-todo-vapor/"
+        newsletter:
+          en: "How does a piston moving back and forth make a wheel turn? I built a 3D model of the Confederación so you can pause the locomotive and follow the rods through a whole turn, one degree at a time."
+          es: "¿Cómo consigue un pistón que va y viene que una rueda dé vueltas? He reconstruido la Confederación en 3D para que puedas parar la locomotora y seguir el movimiento de las bielas durante una vuelta entera, grado a grado."
       - id: gota-a-gota
         topics: ["climate", "places"]
         format: {en: "Interactive 3D map", es: "Mapa 3D interactivo"}
@@ -585,7 +603,7 @@ sections:
         url: "https://danielalmazan.com/salary-calculator-2026/"
 
 homepage:
-  featured: ["gota-a-gota", "turno-de-palabra", "los-ninios-pa-cuando"]
+  featured: ["a-todo-vapor", "gota-a-gota", "turno-de-palabra"]
 topics:
   all: {en: "All", es: "Todo"}
   places: {en: "Places", es: "Lugares"}
